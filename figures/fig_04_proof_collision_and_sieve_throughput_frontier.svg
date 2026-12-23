@@ -1,83 +1,108 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 626" width="1100" height="626" role="img" aria-label="Domain 3 Proof-Collision Inversion and Computational Sieve Frontier">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 630" width="1100" height="630" role="img" aria-label="Domain 3 Proof-Collision Inversion and Computational Sieve Frontier">
   <title>Domain 3 Proof-Collision Inversion and Computational Sieve Frontier</title>
   <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#0F172A" flood-opacity="0.12"/>
+    </filter>
+    <filter id="dotShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#0F172A" flood-opacity="0.28"/>
+    </filter>
     <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0F172A"/>
-      <stop offset="60%" stop-color="#1E3A5F"/>
-      <stop offset="100%" stop-color="#0E7490"/>
+      <stop offset="0%" stop-color="#090D16"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#1E293B"/>
     </linearGradient>
-    <linearGradient id="svhBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0E7490"/>
-      <stop offset="100%" stop-color="#06B6D4"/>
+    <linearGradient id="accentStripe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284C7"/>
+      <stop offset="50%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
     </linearGradient>
-    <linearGradient id="extBar" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#4338CA"/>
-      <stop offset="100%" stop-color="#6366F1"/>
+    <linearGradient id="svhBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
     </linearGradient>
-    <linearGradient id="cmpBar" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="extBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FB923C"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <linearGradient id="cmpBar" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="svhBarH" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0369A1"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="extBarH" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C2410C"/>
+      <stop offset="100%" stop-color="#F97316"/>
+    </linearGradient>
+    <linearGradient id="cmpBarH" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#047857"/>
       <stop offset="100%" stop-color="#10B981"/>
     </linearGradient>
-    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E7490"/>
-    </marker>
-    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
-    </marker>
   </defs>
-  <rect x="0" y="0" width="1100" height="626" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
-  <rect x="16" y="16" width="1068" height="74" rx="10" fill="url(#hdrGrad)"/>
-<text x="36" y="48" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Domain 3: Proof-Collision Inversion &amp; Computational Verification Frontier</text>
-<text x="36" y="73" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Certified search floors log10(M) and exact contrast between SVH Zero-O(.) Conditional Inversion vs. Pasten (2024) Unconditional abc</text>
+  <rect x="1.5" y="1.5" width="1097" height="627" rx="16" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5"/>
+  <rect x="18" y="18" width="1064" height="78" rx="12" fill="url(#hdrGrad)" filter="url(#cardShadow)"/>
+<rect x="18" y="90" width="1064" height="6" rx="3" fill="url(#accentStripe)"/>
+<text x="38" y="51" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21.5" font-weight="800" letter-spacing="-0.2">Domain 3: Proof-Collision Inversion &amp; Computational Verification Frontier</text>
+<text x="38" y="75" fill="#E2E8F0" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Fiery Vermilion = Legacy External Searches  |  Electric Blue &amp; Emerald = SVH Gen-8 ARM64 NEON Certified Floors</text>
 
 
-<text x="36" y="128" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">COMPUTATIONAL ENGINE</text>
-<text x="266" y="128" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">CERTIFIED HEIGHT CEILING log10(M)  [SCALE 0 to 60]</text>
-<text x="790" y="128" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">VERIFIED OUTPUT / METRIC</text>
-<line x1="24" y1="138" x2="1076" y2="138" stroke="#CBD5E1" stroke-width="1.5"/>
-<text x="36" y="170" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Norvig (2000) Python Beal</text>
-<rect x="266" y="152" width="440" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-<rect x="266" y="152" width="132.0" height="26" rx="6" fill="#6366F1"/>
-<text x="408.0" y="170" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">10^18.0</text>
-<text x="790" y="170" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Bases &lt;= 1,000 (legacy)</text>
-<text x="36" y="226" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">ABC@Home (Leiden BOINC)</text>
-<rect x="266" y="208" width="440" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-<rect x="266" y="208" width="139.3" height="26" rx="6" fill="#4F46E5"/>
-<text x="415.3" y="226" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">10^19.0</text>
-<text x="790" y="226" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">All abc triples c &lt; 2^63</text>
-<text x="36" y="282" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">SVH Gen-8 (3,5,7) Tier 3</text>
-<rect x="266" y="264" width="440" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-<rect x="266" y="264" width="282.3" height="26" rx="6" fill="#0891B2"/>
-<text x="558.3" y="282" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">10^38.5</text>
-<text x="790" y="282" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">C0 &lt;= 10^21.15 (Lean cert.)</text>
-<text x="36" y="338" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">SVH Gen-8 (3,4,13) Frontier</text>
-<rect x="266" y="320" width="440" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-<rect x="266" y="320" width="293.3" height="26" rx="6" fill="#0E7490"/>
-<text x="569.3" y="338" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">10^40.0</text>
-<text x="790" y="338" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">C0 &lt;= 10^27.14 (23.9T checks)</text>
-<text x="36" y="394" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">SVH Gen-8 (4,5,23) Peak</text>
-<rect x="266" y="376" width="440" height="26" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-<rect x="266" y="376" width="396.0" height="26" rx="6" fill="#059669"/>
-<text x="672.0" y="394" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">10^54.0</text>
-<text x="790" y="394" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">3.90 T/s ARM64 NEON (0 hits)</text>
+<text x="38" y="132" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">COMPUTATIONAL ENGINE</text>
+<text x="266" y="132" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">CERTIFIED HEIGHT CEILING log10(M)  [SCALE 0 to 60]</text>
+<text x="790" y="132" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">VERIFIED OUTPUT / METRIC</text>
+<line x1="24" y1="142" x2="1076" y2="142" stroke="#0F172A" stroke-width="2.0"/>
+<rect x="24" y="148" width="1052" height="44" rx="7" fill="#F8FAFC"/>
+<text x="38" y="175" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Norvig (2000) Python Beal</text>
+<rect x="266" y="156" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
+<rect x="266" y="156" width="129.0" height="28" rx="6" fill="url(#extBarH)" stroke="#7C2D12" stroke-width="1.8"/>
+<text x="405.0" y="175" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10^18.0</text>
+<text x="790" y="175" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Bases &lt;= 1,000 (legacy)</text>
+<rect x="24" y="203" width="1052" height="44" rx="7" fill="#FFFFFF"/>
+<text x="38" y="230" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">ABC@Home (Leiden BOINC)</text>
+<rect x="266" y="211" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
+<rect x="266" y="211" width="136.2" height="28" rx="6" fill="url(#extBarH)" stroke="#7C2D12" stroke-width="1.8"/>
+<text x="412.2" y="230" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10^19.0</text>
+<text x="790" y="230" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">All abc triples c &lt; 2^63</text>
+<rect x="24" y="258" width="1052" height="44" rx="7" fill="#F8FAFC"/>
+<text x="38" y="285" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">SVH Gen-8 (3,5,7) Tier 3</text>
+<rect x="266" y="266" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
+<rect x="266" y="266" width="275.9" height="28" rx="6" fill="url(#svhBarH)" stroke="#0C4A6E" stroke-width="1.8"/>
+<text x="551.9" y="285" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10^38.5</text>
+<text x="790" y="285" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">C0 &lt;= 10^21.15 (Lean cert.)</text>
+<rect x="24" y="313" width="1052" height="44" rx="7" fill="#FFFFFF"/>
+<text x="38" y="340" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">SVH Gen-8 (3,4,13) Frontier</text>
+<rect x="266" y="321" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
+<rect x="266" y="321" width="286.7" height="28" rx="6" fill="url(#svhBarH)" stroke="#0C4A6E" stroke-width="1.8"/>
+<text x="562.7" y="340" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10^40.0</text>
+<text x="790" y="340" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">C0 &lt;= 10^27.14 (23.9T checks)</text>
+<rect x="24" y="368" width="1052" height="44" rx="7" fill="#F8FAFC"/>
+<text x="38" y="395" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">SVH Gen-8 (4,5,23) Peak</text>
+<rect x="266" y="376" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
+<rect x="266" y="376" width="387.0" height="28" rx="6" fill="url(#cmpBarH)" stroke="#064E3B" stroke-width="1.8"/>
+<text x="663.0" y="395" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10^54.0</text>
+<text x="790" y="395" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">3.90 T/s ARM64 NEON (0 hits)</text>
 
 
-<!-- Bottom Two-Panel Analytic Bridge Contrast -->
-<rect x="24" y="444" width="516" height="162" rx="12" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.5"/>
-<text x="44" y="472" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">SVH Exact Zero-O(.) Proof-Collision Inversion (ProofD)</text>
-<text x="44" y="498" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">log10(C0) &lt;= (6 - S_max(6+eta)) log10(M_floor) - log10(64/27 * 4^eta)</text>
-<text x="44" y="524" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Strength: Exact 2^12 cancellation; Lean integer-power certified;</text>
-<text x="44" y="544" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">converts hardware floors directly into explicit Szpiro targets C0.</text>
-<text x="44" y="568" fill="#B45309" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Honest Limit: Conditional bridge -- needs external c_4^3 &lt;= C0 N^8.</text>
-<text x="44" y="592" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">P = 88.5  |  R = 92.0  |  T = 65.5  (Peak Practicality + Clarity)</text>
+<!-- Bottom Two-Panel High-Contrast Analytic Bridge Contrast -->
+<rect x="24" y="444" width="516" height="166" rx="12" fill="#F0F9FF" stroke="#0369A1" stroke-width="2.5" filter="url(#cardShadow)"/>
+<rect x="24" y="444" width="516" height="34" rx="10" fill="#0369A1"/>
+<text x="42" y="467" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">SVH Exact Zero-O(.) Proof-Collision Inversion (ProofD)</text>
+<text x="42" y="500" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="700">log10(C0) &lt;= (6 - S_max(6+eta)) log10(M_floor) - log10(64/27 * 4^eta)</text>
+<text x="42" y="525" fill="#1E293B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Strength: Exact 2^12 cancellation; Lean integer-power certified;</text>
+<text x="42" y="544" fill="#1E293B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">converts hardware floors directly into explicit Szpiro targets C0.</text>
+<text x="42" y="568" fill="#B45309" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">Honest Limit: Conditional bridge — needs external c_4^3 &lt;= C0 N^8.</text>
+<text x="42" y="594" fill="#0369A1" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">P = 88.5  |  R = 92.0  |  T = 65.5  (Peak Practicality + Clarity)</text>
 
-<rect x="560" y="444" width="516" height="162" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
-<text x="580" y="472" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">Pasten (2024 Invent. Math. &amp; JNT) &amp; Stewart-Yu (2001)</text>
-<text x="580" y="498" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">Unconditional subexponential abc via Shimura curves over Z</text>
-<text x="580" y="524" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Strength: Proves unconditional inequalities over Z with zero hypotheses;</text>
-<text x="580" y="544" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">first major subexponential abc advance in 23 years + Chowla bound.</text>
-<text x="580" y="568" fill="#B45309" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Honest Limit: Exponential exp(rad^eps) cannot yet touch polynomial N^8.</text>
-<text x="580" y="592" fill="#3730A3" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">P = 44.2  |  R = 45.2  |  T = 95.8  (Peak Unconditional Depth)</text>
+<rect x="560" y="444" width="516" height="166" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2.5" filter="url(#cardShadow)"/>
+<rect x="560" y="444" width="516" height="34" rx="10" fill="#C2410C"/>
+<text x="578" y="467" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800">Pasten (2024 Invent. Math. &amp; JNT) &amp; Stewart-Yu (2001)</text>
+<text x="578" y="500" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">Unconditional subexponential abc via Shimura curves over Z</text>
+<text x="578" y="525" fill="#1E293B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Strength: Proves unconditional inequalities over Z with zero hypotheses;</text>
+<text x="578" y="544" fill="#1E293B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">first major subexponential abc advance in 23 years + Chowla bound.</text>
+<text x="578" y="568" fill="#B45309" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">Honest Limit: Exponential exp(rad^eps) cannot yet touch polynomial N^8.</text>
+<text x="578" y="594" fill="#C2410C" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="800">P = 44.2  |  R = 45.2  |  T = 95.8  (Peak Unconditional Depth)</text>
 
 </svg>
