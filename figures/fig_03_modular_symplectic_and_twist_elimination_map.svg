@@ -84,7 +84,7 @@
 <text x="596" y="410" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Jaswal (Late-2026 Preprints, Pending Peer Review)</text>
 <text x="596" y="432" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Targets unconditional n = 11, 17, 19 and genus-511 X_ns+(121)</text>
 <text x="596" y="452" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Crucial Gap: n = 13 [(3,4,13)] remains GRH-conditional</text>
-<text x="596" y="470" fill="#B45309" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">Status: Preprint scrutiny required; elevates (3,4,13) to #1 open</text>
+<text x="596" y="470" fill="#B45309" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">Status: Preprint under review; leaves (3,4,13) #1 open</text>
 
 <rect x="580" y="490" width="476" height="92" rx="8" fill="#ECFDF5" stroke="#059669"/>
 <text x="596" y="514" fill="#047857" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Joint Complementarity on New #1 Frontier (3, 4, 13)</text>

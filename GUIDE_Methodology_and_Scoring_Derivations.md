@@ -106,7 +106,13 @@ $$
 
 with equality if and only if $\mathcal{P} = \mathcal{R} = \mathcal{T}$.
 
-**Proof:** Taking logarithms of $\mathcal{U}_{\text{geo}}$ and applying Jensen's inequality to the strictly concave function $\ln u$ gives $\ln \mathcal{U}_{\text{geo}} = w_{\mathcal{P}}\ln \mathcal{P} + w_{\mathcal{R}}\ln \mathcal{R} + w_{\mathcal{T}}\ln \mathcal{T} \le \ln(w_{\mathcal{P}}\mathcal{P} + w_{\mathcal{R}}\mathcal{R} + w_{\mathcal{T}}\mathcal{T}) = \ln \mathcal{U}_{\text{lin}}$, with strict inequality whenever the three pillar scores are not all equal. $\square$
+**Proof:** Taking logarithms of $`\mathcal{U}_{\text{geo}}`$ and applying Jensen's inequality to the strictly concave function $\ln u$ yields:
+
+$$
+\ln \mathcal{U}_{\text{geo}} = w_{\mathcal{P}}\ln \mathcal{P} + w_{\mathcal{R}}\ln \mathcal{R} + w_{\mathcal{T}}\ln \mathcal{T} \le \ln\bigl(w_{\mathcal{P}}\mathcal{P} + w_{\mathcal{R}}\mathcal{R} + w_{\mathcal{T}}\mathcal{T}\bigr) = \ln \mathcal{U}_{\text{lin}},
+$$
+
+with strict inequality whenever the three pillar scores are not all equal. $\square$
 
 **Why this matters:** $\mathcal{U}_{\text{geo}}$ naturally rewards *balanced* excellence and penalizes extreme lopsidedness. For instance, Pasten (2024) achieves $\mathcal{T} = 95.8$ alongside $\mathcal{P} = 44.2, \mathcal{R} = 45.2$: under the Balanced persona `(0.35, 0.35, 0.30)`, its linear score is `60.03`, whereas its Nash geometric score drops by `3.83` points to `56.20` because deep theory that is hard to parse and currently ineffective numerically suffers an operational bottleneck. Conversely, SVH's Gen-8 NEON mesh (`84.0 / 93.2 / 57.1`) pays a `2.18`-point Nash penalty (`79.77` linear down to `77.59` geometric) because raw hardware speed cannot substitute for an unconditional proof over $\mathbb{Z}$.
 

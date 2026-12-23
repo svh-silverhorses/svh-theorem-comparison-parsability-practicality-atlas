@@ -31,11 +31,11 @@ Once Theoretical Scope & Unconditional Depth ($\mathcal{T}$) is restored as the 
 | :--- | :---: | :---: | :---: | :---: | :---: | :--- |
 | **`P4B-EXT` — PWZ (*A=B*) & NIST DLMF Ch. 16** | External | 72.5 | **95.5** | **97.6** | **87.3** *(Rank #1)* | Unbeaten global ceiling on both Practicality (`95.5`) and Theoretical Scope (`97.6`). |
 | **`P5A-SVH` — SVH Argand Clocks & `4,444` Atlas** | SVH | **94.2** | 94.2 | 69.7 | **86.1** *(Rank #3)* | Unbeaten global ceiling on Parsability (`94.2`) + deployable visual/CSV/3D tooling. |
-| **`P4B-SVH` — SVH Ch03 Rational to ${}_pF_q$ & ${}_3F_2$** | SVH | 92.8 | 92.5 | 71.8 | **85.8** *(Rank #4)* | Strictly higher $\mathcal{T}$ than `P5A-SVH` (`+2.1`) while holding `92.8` $\mathcal{P}$ (higher than any external entry). |
+| **`P4B-SVH` — SVH Ch03 Rational to $`{}_pF_q`$ & $`{}_3F_2`$** | SVH | 92.8 | 92.5 | 71.8 | **85.8** *(Rank #4)* | Strictly higher $\mathcal{T}$ than `P5A-SVH` (`+2.1`) while holding `92.8` $\mathcal{P}$ (higher than any external entry). |
 | **`P1A-SVH` — SVH Poly Beal & `65/65` Lean 4** | SVH | 90.3 | 87.5 | 72.1 | **83.5** *(Rank #5)* | Highest Theoretical Depth (`72.1`) among all Lean-verified SVH frameworks at `90.3` $\mathcal{P}$. |
 | **`P5A-EXT` — Needham *Visual Complex Analysis*** | External | 76.2 | 82.5 | 93.8 | **83.4** *(Rank #6)* | Strictly higher $\mathcal{P}$ (`76.2`) than `P4B-EXT` (`72.5`) while holding massive canonical depth (`93.8` $\mathcal{T}$). |
 
-*(Note: `P5B-EXT` — Arrow–Harris–Marschak / Simpson / Hillery–Zubairy — ranks **#2 in Balanced Overall Usefulness at `86.3`**, sitting just `0.1` $\mathcal{P}$, `2.0` $\mathcal{R}$, and `1.3` $\mathcal{T}$ inside the envelope cast by `P4B-EXT`.)*
+> **Note:** `P5B-EXT` (Arrow–Harris–Marschak / Simpson / Hillery–Zubairy) ranks **#2 in Balanced Overall Usefulness at `86.3`**, sitting just `0.1` $\mathcal{P}$, `2.0` $\mathcal{R}$, and `1.3` $\mathcal{T}$ inside the 3D Pareto envelope cast by `P4B-EXT`.
 
 ---
 
@@ -47,7 +47,7 @@ Because "overall usefulness" depends on *who* is using the mathematics, we evalu
 
 ### Complete 10-Pair Aggregate Comparison Table
 
-| Reader Persona | Weights $(w_{\mathcal{P}}, w_{\mathcal{R}}, w_{\mathcal{T}})$ | SVH Mean ($\mathcal{U}_{\text{geo}}$) | External Mean ($\mathcal{U}_{\text{geo}}$) | Pair Win Split (SVH : Ext) | Joint Composite ($\mathcal{U}_{\text{geo}}$) | Composite Lift Over Best Single Side |
+| Reader Persona | Weights $(w_{\mathcal{P}}, w_{\mathcal{R}}, w_{\mathcal{T}})$ | SVH Mean ($`\mathcal{U}_{\text{geo}}`$) | External Mean ($`\mathcal{U}_{\text{geo}}`$) | Pair Win Split (SVH : Ext) | Joint Composite ($`\mathcal{U}_{\text{geo}}`$) | Composite Lift Over Best Single Side |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Balanced General** | `(0.35, 0.35, 0.30)` | **79.37** | 73.15 | **8 : 2** | **86.59** | **`+7.22`** *(over SVH)* / **`+13.44`** *(over Ext)* |
 | **Educator / Student** | `(0.55, 0.30, 0.15)` | **81.98** | 67.79 | **10 : 0** | **84.40** | **`+2.42`** *(over SVH)* / **`+16.61`** *(over Ext)* |
@@ -63,7 +63,13 @@ $$
 (1 - \epsilon)^{w_{\mathcal{P}}} \left(\frac{\mathcal{P}(S)}{\mathcal{P}(E)}\right)^{w_{\mathcal{P}}} \left(\frac{\mathcal{R}(C)}{\mathcal{R}(E)}\right)^{w_{\mathcal{R}}} \gt 1.
 $$
 
-**Proof:** Dividing $\mathcal{U}_{\text{geo}}(C)$ by $\mathcal{U}_{\text{geo}}(S)$ yields $(1 - \epsilon)^{w_{\mathcal{P}}} (\mathcal{R}(C)/\mathcal{R}(S))^{w_{\mathcal{R}}} (\mathcal{T}(E)/\mathcal{T}(S))^{w_{\mathcal{T}}} \ge (1 - \epsilon)^{w_{\mathcal{P}}} (\mathcal{T}(E)/\mathcal{T}(S))^{w_{\mathcal{T}}}$, which exceeds $1$ iff the first inequality holds. Dividing $\mathcal{U}_{\text{geo}}(C)$ by $\mathcal{U}_{\text{geo}}(E)$ directly yields the second inequality (since $\mathcal{T}(C) = \mathcal{T}(E)$ ). Plugging in our 10-pair empirical ratios ($\mathcal{T}(E)/\mathcal{T}(S) = 92.49 / 66.48 = 1.391$ and $\mathcal{P}(S)/\mathcal{P}(E) = 83.70 / 59.43 = 1.408$):
+**Proof:** Dividing $`\mathcal{U}_{\text{geo}}(C)`$ by $`\mathcal{U}_{\text{geo}}(S)`$ yields:
+
+$$
+\frac{\mathcal{U}_{\text{geo}}(C)}{\mathcal{U}_{\text{geo}}(S)} = (1 - \epsilon)^{w_{\mathcal{P}}} \left(\frac{\mathcal{R}(C)}{\mathcal{R}(S)}\right)^{w_{\mathcal{R}}} \left(\frac{\mathcal{T}(E)}{\mathcal{T}(S)}\right)^{w_{\mathcal{T}}} \ge (1 - \epsilon)^{w_{\mathcal{P}}} \left(\frac{\mathcal{T}(E)}{\mathcal{T}(S)}\right)^{w_{\mathcal{T}}},
+$$
+
+which exceeds $1$ iff the first inequality holds. Dividing $`\mathcal{U}_{\text{geo}}(C)`$ by $`\mathcal{U}_{\text{geo}}(E)`$ directly yields the second inequality (since $\mathcal{T}(C) = \mathcal{T}(E)$ ). Plugging in our 10-pair empirical ratios ($\mathcal{T}(E)/\mathcal{T}(S) = 92.49 / 66.48 = 1.391$ and $\mathcal{P}(S)/\mathcal{P}(E) = 83.70 / 59.43 = 1.408$):
 - Under **Balanced** $(0.35, 0.35, 0.30)$: $1.391^{0.30} = 1.104 \gt 0.96^{-0.35} = 1.014$, and $0.96^{0.35}\cdot 1.408^{0.35}\cdot (88.48/74.82)^{0.35} = 1.178 \gt 1$.
 - Even under **Educator** $(0.55, 0.30, 0.15)$: $1.391^{0.15} = 1.051 \gt 0.96^{-0.55} = 1.023$, so **every single one of the four personas gains strictly positive utility from combining SVH with its closest external peer**. $\square$
 

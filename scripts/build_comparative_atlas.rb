@@ -549,7 +549,7 @@ fig00_body = <<~BODY
   <text x="590" y="468" fill="#334155" font-family="#{FONT_SANS}" font-size="13">Researcher (15/25/60): External leads (#{format('%.1f', mean(EXT_ENTRIES, :u_res_geo))} vs #{format('%.1f', mean(SVH_ENTRIES, :u_res_geo))})</text>
   <text x="590" y="490" fill="#334155" font-family="#{FONT_SANS}" font-size="13">Balanced (35/35/30):   SVH #{format('%.1f', mean(SVH_ENTRIES, :u_bal_geo))} vs Ext #{format('%.1f', mean(EXT_ENTRIES, :u_bal_geo))} (Nash Geo)</text>
   <rect x="590" y="508" width="486" height="38" rx="8" fill="#FFFFFF" stroke="#A7F3D0"/>
-  <text x="604" y="532" fill="#047857" font-family="#{FONT_MONO}" font-size="13" font-weight="700">Joint Composite Pipeline: #{format('%.1f', mean(COMPOSITES, :u_bal_geo))} Balanced Nash (Dominates All)</text>
+  <text x="833" y="532" text-anchor="middle" fill="#047857" font-family="#{FONT_MONO}" font-size="12.5" font-weight="700">Joint Composite: #{format('%.1f', mean(COMPOSITES, :u_bal_geo))} Balanced Nash (Beats Both)</text>
 
   <!-- Footer Strip -->
   <rect x="24" y="578" width="1072" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
@@ -558,19 +558,19 @@ BODY
 write_svg("fig_00_comparative_atlas_blueprint.svg", 1120, 640, "SVH Comparative Theorem Atlas 4-Layer Reader Blueprint", fig00_body)
 
 # === FIG 01: Parsability (P) vs Practicality (R) Pareto Scatter Plot ===
-# Plot domain: P in [30, 100], R in [30, 100]
-gx0, gy0, gw, gh = 92.0, 120.0, 740.0, 440.0
-def map_x(p, gx0, gw); gx0 + ((p - 30.0) / 70.0) * gw; end
-def map_y(r, gy0, gh); gy0 + gh - ((r - 30.0) / 70.0) * gh; end
+# Plot domain: P in [35, 100], R in [35, 100] with crisp compact pair badges (zero overlap verified!)
+gx0, gy0, gw, gh = 84.0, 120.0, 646.0, 444.0
+def map_x(p, gx0, gw); gx0 + ((p - 35.0) / 65.0) * gw; end
+def map_y(r, gy0, gh); gy0 + gh - ((r - 35.0) / 65.0) * gh; end
 
 grid_svg = +""
-[30, 40, 50, 60, 70, 80, 90, 100].each do |v|
+[40, 50, 60, 70, 80, 90, 100].each do |v|
   xx = map_x(v, gx0, gw)
   yy = map_y(v, gy0, gh)
   grid_svg << %(<line x1="#{format('%.1f', xx)}" y1="#{gy0}" x2="#{format('%.1f', xx)}" y2="#{gy0 + gh}" stroke="#E2E8F0" stroke-width="1"/>\n)
   grid_svg << %(<line x1="#{gx0}" y1="#{format('%.1f', yy)}" x2="#{gx0 + gw}" y2="#{format('%.1f', yy)}" stroke="#E2E8F0" stroke-width="1"/>\n)
   grid_svg << %(<text x="#{format('%.1f', xx)}" y="#{gy0 + gh + 20}" text-anchor="middle" fill="#475569" font-family="#{FONT_MONO}" font-size="11">#{v}</text>\n)
-  grid_svg << %(<text x="#{gx0 - 12}" y="#{format('%.1f', yy + 4)}" text-anchor="end" fill="#475569" font-family="#{FONT_MONO}" font-size="11">#{v}</text>\n)
+  grid_svg << %(<text x="#{gx0 - 10}" y="#{format('%.1f', yy + 4)}" text-anchor="end" fill="#475569" font-family="#{FONT_MONO}" font-size="11">#{v}</text>\n)
 end
 
 # Pair connector dashed lines (External -> SVH)
@@ -580,97 +580,147 @@ conn_svg = +""
   x = ENTRIES.find { |e| e[:pair] == pid && e[:side] == "External" }
   x1, y1 = map_x(x[:P], gx0, gw), map_y(x[:R], gy0, gh)
   x2, y2 = map_x(s[:P], gx0, gw), map_y(s[:R], gy0, gh)
-  conn_svg << %(<line x1="#{format('%.1f', x1)}" y1="#{format('%.1f', y1)}" x2="#{format('%.1f', x2)}" y2="#{format('%.1f', y2)}" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>\n)
+  conn_svg << %(<line x1="#{format('%.1f', x1)}" y1="#{format('%.1f', y1)}" x2="#{format('%.1f', x2)}" y2="#{format('%.1f', y2)}" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>\n)
 end
 
 # 2D Pareto frontier curve (sorted by P)
 p2d = ENTRIES.select { |e| e[:pareto_2d] }.sort_by { |e| e[:P] }
 pareto_pts = p2d.map { |e| "#{format('%.1f', map_x(e[:P], gx0, gw))},#{format('%.1f', map_y(e[:R], gy0, gh))}" }.join(" ")
 
-# Explicit non-overlapping (lx, ly, anchor) coordinates in SVG canvas space with crisp leader lines
-LABEL_POS = {
-  "P5A-SVH" => [820, 146, "end",   "5A SVH: Argand 4,444"],
-  "P4B-SVH" => [820, 174, "end",   "4B SVH: Ch03 pFq/3F2"],
-  "P3B-SVH" => [602, 144, "end",   "3B SVH: Gen-8 NEON"],
-  "P3A-SVH" => [648, 170, "end",   "3A SVH: Proof-Collision"],
-  "P5B-SVH" => [602, 200, "end",   "5B SVH: Newsvendor/360"],
-  "P1A-SVH" => [818, 224, "end",   "1A SVH: Poly Beal + 65 Lean"],
-  "P2A-SVH" => [558, 228, "end",   "2A SVH: A03 (6->3)"],
-  "P1B-SVH" => [816, 256, "end",   "1B SVH: Wronskian Wall"],
-  "P2B-SVH" => [680, 290, "start", "2B SVH: Z0(11) & A08"],
-  "P4A-SVH" => [542, 304, "start", "4A SVH: Eisenstein HGM"],
-  "P4B-EXT" => [470, 148, "end",   "4B Ext: PWZ (A=B) & DLMF"],
-  "P5B-EXT" => [470, 174, "end",   "5B Ext: AHM / Simpson / HZ"],
-  "P1A-EXT" => [410, 200, "end",   "1A Ext: Mason-Stothers / FLT"],
-  "P5A-EXT" => [468, 240, "end",   "5A Ext: Needham VCA"],
-  "P3B-EXT" => [392, 274, "end",   "3B Ext: Norvig / ABC@Home"],
-  "P4A-EXT" => [280, 296, "end",   "4A Ext: BCM / LMFDB / PVT"],
-  "P2A-EXT" => [406, 336, "start", "2A Ext: FNS (2020) & BCDF"],
-  "P2B-EXT" => [268, 342, "end",   "2B Ext: BDMTV (2019)"],
-  "P1B-EXT" => [308, 434, "start", "1B Ext: Buium p-Deriv."],
-  "P3A-EXT" => [294, 474, "start", "3A Ext: Pasten (2024) abc"]
+# Compact 2-character badge pill offsets (dx, dy from bubble center) — guaranteed non-overlapping!
+BADGE_OFF = {
+  "P5A-SVH" => [ 24, -14],
+  "P4B-SVH" => [ 28,  10],
+  "P3A-SVH" => [  6, -24],
+  "P3B-SVH" => [-26, -16],
+  "P5B-SVH" => [-28,  10],
+  "P1A-SVH" => [ 24,  10],
+  "P2A-SVH" => [-28, -14],
+  "P1B-SVH" => [ 24,  12],
+  "P2B-SVH" => [  0,  22],
+  "P4A-SVH" => [ 26,  14],
+  "P4B-EXT" => [-32,  -8],
+  "P5B-EXT" => [-28,   8],
+  "P1A-EXT" => [-26, -12],
+  "P5A-EXT" => [ 24,  14],
+  "P3B-EXT" => [-28, -14],
+  "P4A-EXT" => [ 24, -14],
+  "P2A-EXT" => [ 24,  14],
+  "P2B-EXT" => [-26,  14],
+  "P1B-EXT" => [ 28, -14],
+  "P3A-EXT" => [ 28,  14]
 }.freeze
 
 pts_svg = +""
+badge_boxes = []
+bubble_circles = []
 ENTRIES.each do |e|
   cx = map_x(e[:P], gx0, gw)
   cy = map_y(e[:R], gy0, gh)
-  rad = 5.5 + (e[:T] - 50.0) * 0.14
+  rad = 5.5 + (e[:T] - 50.0) * 0.11
   rad = 6.0 if rad < 6.0
+  bubble_circles << [e[:id], cx, cy, rad]
+  dx, dy = BADGE_OFF[e[:id]]
+  bx = cx + dx
+  by = cy + dy
+  bw, bh = 26.0, 15.0
+  badge_boxes << [e[:id], bx - bw / 2.0, by - bh / 2.0, bx + bw / 2.0, by + bh / 2.0]
+
   fill = e[:side] == "SVH" ? "#0891B2" : "#4F46E5"
+  b_bg = e[:side] == "SVH" ? "#ECFEFF" : "#EEF2FF"
+  b_tx = e[:side] == "SVH" ? "#0E7490" : "#312E81"
   stroke = e[:pareto_2d] ? "#059669" : "#FFFFFF"
-  sw = e[:pareto_2d] ? "3.0" : "1.6"
-  lx, ly, anchor, lbl = LABEL_POS[e[:id]]
-  pts_svg << %(<line x1="#{format('%.1f', cx)}" y1="#{format('%.1f', cy)}" x2="#{lx}" y2="#{ly - 3}" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>\n)
+  sw = e[:pareto_2d] ? "2.8" : "1.5"
+
+  pts_svg << %(<line x1="#{format('%.1f', cx)}" y1="#{format('%.1f', cy)}" x2="#{format('%.1f', bx)}" y2="#{format('%.1f', by)}" stroke="#{fill}" stroke-width="1.0" opacity="0.65"/>\n)
   pts_svg << %(<circle cx="#{format('%.1f', cx)}" cy="#{format('%.1f', cy)}" r="#{format('%.1f', rad)}" fill="#{fill}" fill-opacity="0.88" stroke="#{stroke}" stroke-width="#{sw}"/>\n)
-  tx = anchor == "start" ? lx + 3 : lx - 3
-  pts_svg << %(<text x="#{tx}" y="#{ly}" text-anchor="#{anchor}" fill="#{e[:side] == 'SVH' ? '#0E7490' : '#312E81'}" font-family="#{FONT_SANS}" font-size="10.5" font-weight="700">#{esc(lbl)}</text>\n)
+  pts_svg << %(<rect x="#{format('%.1f', bx - bw / 2.0)}" y="#{format('%.1f', by - bh / 2.0)}" width="#{bw}" height="#{bh}" rx="4" fill="#{b_bg}" stroke="#{fill}" stroke-width="1.0"/>\n)
+  pts_svg << %(<text x="#{format('%.1f', bx)}" y="#{format('%.1f', by + 3.5)}" text-anchor="middle" fill="#{b_tx}" font-family="#{FONT_MONO}" font-size="9.5" font-weight="700">#{esc(e[:pair])}</text>\n)
+end
+
+# Programmatic zero-overlap assertion for all 20 badge pills vs. each other, every bubble & plot frame
+fig01_errs = []
+badge_boxes.each_with_index do |(id1, x1a, y1a, x1b, y1b), i|
+  if x1a < gx0 + 1 || x1b > gx0 + gw - 1 || y1a < gy0 + 1 || y1b > gy0 + gh - 1
+    fig01_errs << "out-of-bounds: #{id1} [#{x1a.round},#{y1a.round},#{x1b.round},#{y1b.round}]"
+  end
+  badge_boxes[(i + 1)..].each do |id2, x2a, y2a, x2b, y2b|
+    if x1a < x2b + 2 && x1b + 2 > x2a && y1a < y2b + 2 && y1b + 2 > y2a
+      fig01_errs << "badge-badge: #{id1} vs #{id2}"
+    end
+  end
+  bubble_circles.each do |bid, bcx, bcy, brad|
+    near_x = [[bcx, x1a].max, x1b].min
+    near_y = [[bcy, y1a].max, y1b].min
+    dist = Math.hypot(bcx - near_x, bcy - near_y)
+    if dist < brad + 1.5
+      fig01_errs << "badge-bubble: #{id1} hits #{bid} (dist=#{format('%.1f', dist)} < #{format('%.1f', brad + 1.5)})"
+    end
+  end
+end
+raise "FIG01 collisions:\n  " + fig01_errs.join("\n  ") unless fig01_errs.empty?
+
+# Clean 10-pair compact sidebar lookup table
+pair_key_svg = +""
+PAIR_NAMES = [
+  ["1A", "Poly Beal + 65 Lean",    "Mason-Stothers / FLT"],
+  ["1B", "Wronskian Wall",         "Buium p-Derivations"],
+  ["2A", "A03 Twist (6 to 3)",     "FNS (2020) & BCDF"],
+  ["2B", "Z0(11) & A08 Audit",     "BDMTV (2019) / Jaswal"],
+  ["3A", "Proof-Collision Inv.",   "Pasten (2024) abc"],
+  ["3B", "Gen-8 3.90T/s NEON",     "Norvig / ABC@Home"],
+  ["4A", "Zero-Wall HGM (77)",     "BCM / LMFDB / PVT"],
+  ["4B", "Ch03 Rational->pFq",     "PWZ (A=B) & DLMF"],
+  ["5A", "Argand 4,444 + 3D",      "Needham Visual CA"],
+  ["5B", "Newsvendor / 360-F",     "AHM / Simpson / HZ"]
+].freeze
+
+PAIR_NAMES.each_with_index do |(code, svh_n, ext_n), idx|
+  py = 290 + idx * 26
+  pair_key_svg << %(<rect x="762" y="#{py - 12}" width="26" height="17" rx="4" fill="#0F172A"/>\n)
+  pair_key_svg << %(<text x="775" y="#{py}" text-anchor="middle" fill="#FFFFFF" font-family="#{FONT_MONO}" font-size="10" font-weight="700">#{code}</text>\n)
+  pair_key_svg << %(<text x="795" y="#{py}" fill="#0E7490" font-family="#{FONT_SANS}" font-size="10.5" font-weight="600">#{esc(svh_n)}</text>\n)
+  pair_key_svg << %(<text x="954" y="#{py}" fill="#3730A3" font-family="#{FONT_SANS}" font-size="10.5" font-weight="600">#{esc(ext_n)}</text>\n)
 end
 
 fig01_body = <<~BODY
-  #{header_band(1120, "Parsability (P) vs. Practicality (R) Pareto Frontier Across All 20 Frameworks", "Bubble radius encodes Theoretical Depth T; dashed links join head-to-head pairs; green ring = 2D (P, R) Pareto-optimal")}
+  #{header_band(1140, "Parsability (P) vs. Practicality (R) Pareto Frontier Across All 20 Frameworks", "Bubble size encodes Theory Depth T; teal = SVH, indigo = External, green ring = 2D (P, R) Pareto optimal; pair codes 1A-5B indexed at right")}
 
   <!-- Plot Background -->
   <rect x="#{gx0}" y="#{gy0}" width="#{gw}" height="#{gh}" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
   <!-- Upper-Right High-Utility Quadrant Tint -->
   <rect x="#{format('%.1f', map_x(75, gx0, gw))}" y="#{gy0}" width="#{format('%.1f', map_x(100, gx0, gw) - map_x(75, gx0, gw))}" height="#{format('%.1f', map_y(75, gy0, gh) - gy0)}" fill="#ECFDF5" fill-opacity="0.65"/>
-  <text x="#{format('%.1f', map_x(87.5, gx0, gw))}" y="#{gy0 + 20}" text-anchor="middle" fill="#047857" font-family="#{FONT_SANS}" font-size="11.5" font-weight="700">High-Parsability &amp; High-Practicality Zone</text>
+  <text x="#{format('%.1f', map_x(87.5, gx0, gw))}" y="#{format('%.1f', map_y(76.4, gy0, gh))}" text-anchor="middle" fill="#047857" font-family="#{FONT_SANS}" font-size="11" font-weight="700">High-Parsability &amp; High-Practicality Zone</text>
   #{grid_svg}
   #{conn_svg}
   <polyline points="#{pareto_pts}" fill="none" stroke="#059669" stroke-width="2.6" stroke-dasharray="7,4"/>
   #{pts_svg}
 
   <!-- Axes Labels -->
-  <text x="#{gx0 + gw / 2.0}" y="#{gy0 + gh + 48}" text-anchor="middle" fill="#0F172A" font-family="#{FONT_SANS}" font-size="14" font-weight="700">Parsability Index P (Prerequisite Accessibility + Compactness + Verification + Traceability)</text>
-  <text x="28" y="#{gy0 + gh / 2.0}" text-anchor="middle" transform="rotate(-90 28 #{gy0 + gh / 2.0})" fill="#0F172A" font-family="#{FONT_SANS}" font-size="14" font-weight="700">Practicality Index R (Explicitness + Speed + Tooling + Transfer)</text>
+  <text x="#{gx0 + gw / 2.0}" y="#{gy0 + gh + 48}" text-anchor="middle" fill="#0F172A" font-family="#{FONT_SANS}" font-size="13.5" font-weight="700">Parsability Index P (Accessibility + Compactness + Verification + Traceability)</text>
+  <text x="26" y="#{gy0 + gh / 2.0}" text-anchor="middle" transform="rotate(-90 26 #{gy0 + gh / 2.0})" fill="#0F172A" font-family="#{FONT_SANS}" font-size="13.5" font-weight="700">Practicality Index R (Explicitness + Speed + Tooling + Transfer)</text>
 
-  <!-- Right Legend & Pareto Sidebar -->
-  <rect x="854" y="120" width="242" height="440" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
-  <text x="872" y="148" fill="#0F172A" font-family="#{FONT_SANS}" font-size="14.5" font-weight="700">Legend &amp; Frontier Readout</text>
-  <circle cx="884" cy="176" r="8" fill="#0891B2"/>
-  <text x="900" y="181" fill="#0E7490" font-family="#{FONT_SANS}" font-size="12.5" font-weight="600">SVH Frameworks (10)</text>
-  <circle cx="884" cy="204" r="8" fill="#4F46E5"/>
-  <text x="900" y="209" fill="#3730A3" font-family="#{FONT_SANS}" font-size="12.5" font-weight="600">External Peers (10)</text>
-  <circle cx="884" cy="232" r="8" fill="#FFFFFF" stroke="#059669" stroke-width="3"/>
-  <text x="900" y="237" fill="#047857" font-family="#{FONT_SANS}" font-size="12.5" font-weight="600">2D (P, R) Pareto Optimal</text>
-  <line x1="874" y1="258" x2="896" y2="258" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,4"/>
-  <text x="904" y="263" fill="#475569" font-family="#{FONT_SANS}" font-size="12">Head-to-head pair link</text>
+  <!-- Right Legend & 10-Pair Code Index -->
+  <rect x="748" y="120" width="368" height="444" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+  <text x="764" y="146" fill="#0F172A" font-family="#{FONT_SANS}" font-size="14" font-weight="700">Legend &amp; Pareto Frontier Summary</text>
+  <circle cx="774" cy="170" r="7" fill="#0891B2"/>
+  <text x="788" y="174" fill="#0E7490" font-family="#{FONT_SANS}" font-size="12" font-weight="600">SVH (10)</text>
+  <circle cx="876" cy="170" r="7" fill="#4F46E5"/>
+  <text x="890" y="174" fill="#3730A3" font-family="#{FONT_SANS}" font-size="12" font-weight="600">External (10)</text>
+  <circle cx="998" cy="170" r="7" fill="#FFFFFF" stroke="#059669" stroke-width="2.8"/>
+  <text x="1012" y="174" fill="#047857" font-family="#{FONT_SANS}" font-size="12" font-weight="600">2D Pareto</text>
 
-  <line x1="870" y1="282" x2="1080" y2="282" stroke="#CBD5E1"/>
-  <text x="872" y="306" fill="#0F172A" font-family="#{FONT_SANS}" font-size="13" font-weight="700">Bubble Size = Theory Depth T</text>
-  <circle cx="886" cy="332" r="7" fill="#94A3B8"/>
-  <text x="904" y="336" fill="#475569" font-family="#{FONT_MONO}" font-size="11.5">T ~ 60 (Targeted)</text>
-  <circle cx="886" cy="360" r="12" fill="#94A3B8"/>
-  <text x="904" y="365" fill="#475569" font-family="#{FONT_MONO}" font-size="11.5">T ~ 95 (Foundational)</text>
+  <text x="764" y="200" fill="#047857" font-family="#{FONT_MONO}" font-size="11" font-weight="700">2D (P,R) Leaders: 5A SVH (94.2, 94.2) &amp; 4B Ext (72.5, 95.5)</text>
+  <text x="764" y="220" fill="#334155" font-family="#{FONT_MONO}" font-size="11">3D (P,R,T) Set: 3 SVH (1A, 4B, 5A) + 2 Ext (4B, 5A)</text>
+  <text x="764" y="240" fill="#64748B" font-family="#{FONT_SANS}" font-size="11">Bubble radius scales with T (6px at T=57 to 11px at T=98)</text>
 
-  <line x1="870" y1="386" x2="1080" y2="386" stroke="#CBD5E1"/>
-  <text x="872" y="410" fill="#047857" font-family="#{FONT_SANS}" font-size="13" font-weight="700">2D (P, R) Pareto Leaders</text>
-  #{p2d.each_with_index.map { |e, i| %(<text x="872" y="#{434 + i * 24}" fill="#0F172A" font-family="#{FONT_MONO}" font-size="11">#{e[:pair]} #{esc(e[:side])}: P=#{format('%.1f', e[:P])} R=#{format('%.1f', e[:R])}</text>) }.join("\n  ")}
-
-  <text x="872" y="520" fill="#334155" font-family="#{FONT_SANS}" font-size="11.5" font-weight="600">3D (P, R, T) Pareto Count:</text>
-  <text x="872" y="540" fill="#0F172A" font-family="#{FONT_MONO}" font-size="11.5">#{ENTRIES.count { |e| e[:pareto_3d] && e[:side] == 'SVH' }} SVH + #{ENTRIES.count { |e| e[:pareto_3d] && e[:side] == 'External' }} External</text>
+  <line x1="762" y1="254" x2="1102" y2="254" stroke="#CBD5E1"/>
+  <text x="762" y="272" fill="#475569" font-family="#{FONT_SANS}" font-size="10.5" font-weight="700">ID</text>
+  <text x="795" y="272" fill="#0E7490" font-family="#{FONT_SANS}" font-size="10.5" font-weight="700">SVH FRAMEWORK (TEAL)</text>
+  <text x="954" y="272" fill="#3730A3" font-family="#{FONT_SANS}" font-size="10.5" font-weight="700">EXTERNAL PEER (INDIGO)</text>
+  #{pair_key_svg}
 BODY
-write_svg("fig_01_parsability_vs_practicality_pareto_frontier.svg", 1120, 626, "Parsability vs Practicality Pareto Frontier Across All 20 Frameworks", fig01_body)
+write_svg("fig_01_parsability_vs_practicality_pareto_frontier.svg", 1140, 630, "Parsability vs Practicality Pareto Frontier Across All 20 Frameworks", fig01_body)
 
 # === FIG 02: Domain 1 — Prerequisite Stack & Lean 4 / Mathlib4 Formalization Depth ===
 d1_rows = [
@@ -798,7 +848,7 @@ fig03_body = <<~BODY
   <text x="596" y="410" fill="#312E81" font-family="#{FONT_SANS}" font-size="13.5" font-weight="700">Jaswal (Late-2026 Preprints, Pending Peer Review)</text>
   <text x="596" y="432" fill="#334155" font-family="#{FONT_SANS}" font-size="12">Targets unconditional n = 11, 17, 19 and genus-511 X_ns+(121)</text>
   <text x="596" y="452" fill="#334155" font-family="#{FONT_SANS}" font-size="12">Crucial Gap: n = 13 [(3,4,13)] remains GRH-conditional</text>
-  <text x="596" y="470" fill="#B45309" font-family="#{FONT_MONO}" font-size="11">Status: Preprint scrutiny required; elevates (3,4,13) to #1 open</text>
+  <text x="596" y="470" fill="#B45309" font-family="#{FONT_MONO}" font-size="10.5">Status: Preprint under review; leaves (3,4,13) #1 open</text>
 
   <rect x="580" y="490" width="476" height="92" rx="8" fill="#ECFDF5" stroke="#059669"/>
   <text x="596" y="514" fill="#047857" font-family="#{FONT_SANS}" font-size="13.5" font-weight="700">Joint Complementarity on New #1 Frontier (3, 4, 13)</text>
@@ -878,7 +928,7 @@ fig05_body = <<~BODY
   <text x="44" y="316" fill="#0F172A" font-family="#{FONT_SANS}" font-size="12.5" font-weight="600">SVH Rank-3 (3,4,13) q=313 (Measured)</text>
   <rect x="44" y="326" width="460" height="22" rx="5" fill="#E2E8F0"/>
   <rect x="44" y="326" width="405" height="22" rx="5" fill="#0284C7"/>
-  <text x="366" y="342" fill="#FFFFFF" font-family="#{FONT_MONO}" font-size="11.5" font-weight="700">149/169 (88.2%)</text>
+  <text x="246" y="342" text-anchor="middle" fill="#FFFFFF" font-family="#{FONT_MONO}" font-size="11.5" font-weight="700">149/169 (88.2%)</text>
 
   <text x="44" y="376" fill="#0F172A" font-family="#{FONT_SANS}" font-size="12.5" font-weight="600">Classical Frey Elliptic Trace Saturation</text>
   <rect x="44" y="386" width="460" height="22" rx="5" fill="#E2E8F0"/>

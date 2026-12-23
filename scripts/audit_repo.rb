@@ -137,6 +137,17 @@ md_files.each do |f|
     issues << "[TRAP word-$] #{rel}:#{lno}: #{line.strip}" if no_code =~ /[A-Za-z0-9]-\$[^$\s]/
     issues << "[TRAP $ in link] #{rel}:#{lno}: #{line.strip}" if no_code =~ /\[[^\]]*\$[^\]]*\]\([^)]+\)/
     issues << "[TRAP $ in italics] #{rel}:#{lno}: #{line.strip}" if no_code =~ /(?<!\*)\*[^*\n]*\$[^*\n]*\*(?!\*)/
+    # Rule 15: GitHub CommonMark parses pairs of non-intraword '_' (like '}_' in '\mathcal{U}_{\text{...}}')
+    # across inline $...$ spans as <em>! Flag any line with >=2 such non-intraword underscores inside inline $...$.
+    no_bt_math = no_code.gsub(/\$`[^`\n]+`\$/, "")
+    inline_spans = no_bt_math.scan(/(?<!\\)\$(?!\$)([^$\n]+?)(?<!\\)\$/).flatten
+    flank_us = inline_spans.sum { |sp| sp.scan(/[^A-Za-z0-9]_/).size }
+    if flank_us >= 2
+      issues << "[COMMONMARK }_ IN MATH] #{rel}:#{lno}: >=2 non-intraword '_' in inline $...$ (use $`...`$ or $$)"
+    end
+    if no_bt_math.strip.start_with?("*(") && no_bt_math.include?("$")
+      issues << "[ITALIC PARAGRAPH MATH] #{rel}:#{lno}: remove outer *...* around paragraph containing $"
+    end
   end
 
   # Verify all relative markdown links and images resolve cleanly on disk

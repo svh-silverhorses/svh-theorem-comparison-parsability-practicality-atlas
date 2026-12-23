@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 626" width="1120" height="626" role="img" aria-label="Parsability vs Practicality Pareto Frontier Across All 20 Frameworks">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 630" width="1140" height="630" role="img" aria-label="Parsability vs Practicality Pareto Frontier Across All 20 Frameworks">
   <title>Parsability vs Practicality Pareto Frontier Across All 20 Frameworks</title>
   <defs>
     <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -26,153 +26,202 @@
       <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
     </marker>
   </defs>
-  <rect x="0" y="0" width="1120" height="626" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
-  <rect x="16" y="16" width="1088" height="74" rx="10" fill="url(#hdrGrad)"/>
+  <rect x="0" y="0" width="1140" height="630" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="16" y="16" width="1108" height="74" rx="10" fill="url(#hdrGrad)"/>
 <text x="36" y="48" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Parsability (P) vs. Practicality (R) Pareto Frontier Across All 20 Frameworks</text>
-<text x="36" y="73" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Bubble radius encodes Theoretical Depth T; dashed links join head-to-head pairs; green ring = 2D (P, R) Pareto-optimal</text>
+<text x="36" y="73" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Bubble size encodes Theory Depth T; teal = SVH, indigo = External, green ring = 2D (P, R) Pareto optimal; pair codes 1A-5B indexed at right</text>
 
 
 <!-- Plot Background -->
-<rect x="92.0" y="120.0" width="740.0" height="440.0" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+<rect x="84.0" y="120.0" width="646.0" height="444.0" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
 <!-- Upper-Right High-Utility Quadrant Tint -->
-<rect x="567.7" y="120.0" width="264.3" height="157.1" fill="#ECFDF5" fill-opacity="0.65"/>
-<text x="699.9" y="140.0" text-anchor="middle" fill="#047857" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700">High-Parsability &amp; High-Practicality Zone</text>
-<line x1="92.0" y1="120.0" x2="92.0" y2="560.0" stroke="#E2E8F0" stroke-width="1"/>
-<line x1="92.0" y1="560.0" x2="832.0" y2="560.0" stroke="#E2E8F0" stroke-width="1"/>
-<text x="92.0" y="580.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">30</text>
-<text x="80.0" y="564.0" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">30</text>
-<line x1="197.7" y1="120.0" x2="197.7" y2="560.0" stroke="#E2E8F0" stroke-width="1"/>
-<line x1="92.0" y1="497.1" x2="832.0" y2="497.1" stroke="#E2E8F0" stroke-width="1"/>
-<text x="197.7" y="580.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">40</text>
-<text x="80.0" y="501.1" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">40</text>
-<line x1="303.4" y1="120.0" x2="303.4" y2="560.0" stroke="#E2E8F0" stroke-width="1"/>
-<line x1="92.0" y1="434.3" x2="832.0" y2="434.3" stroke="#E2E8F0" stroke-width="1"/>
-<text x="303.4" y="580.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">50</text>
-<text x="80.0" y="438.3" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">50</text>
-<line x1="409.1" y1="120.0" x2="409.1" y2="560.0" stroke="#E2E8F0" stroke-width="1"/>
-<line x1="92.0" y1="371.4" x2="832.0" y2="371.4" stroke="#E2E8F0" stroke-width="1"/>
-<text x="409.1" y="580.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">60</text>
-<text x="80.0" y="375.4" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">60</text>
-<line x1="514.9" y1="120.0" x2="514.9" y2="560.0" stroke="#E2E8F0" stroke-width="1"/>
-<line x1="92.0" y1="308.6" x2="832.0" y2="308.6" stroke="#E2E8F0" stroke-width="1"/>
-<text x="514.9" y="580.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">70</text>
-<text x="80.0" y="312.6" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">70</text>
-<line x1="620.6" y1="120.0" x2="620.6" y2="560.0" stroke="#E2E8F0" stroke-width="1"/>
-<line x1="92.0" y1="245.7" x2="832.0" y2="245.7" stroke="#E2E8F0" stroke-width="1"/>
-<text x="620.6" y="580.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">80</text>
-<text x="80.0" y="249.7" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">80</text>
-<line x1="726.3" y1="120.0" x2="726.3" y2="560.0" stroke="#E2E8F0" stroke-width="1"/>
-<line x1="92.0" y1="182.9" x2="832.0" y2="182.9" stroke="#E2E8F0" stroke-width="1"/>
-<text x="726.3" y="580.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">90</text>
-<text x="80.0" y="186.9" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">90</text>
-<line x1="832.0" y1="120.0" x2="832.0" y2="560.0" stroke="#E2E8F0" stroke-width="1"/>
-<line x1="92.0" y1="120.0" x2="832.0" y2="120.0" stroke="#E2E8F0" stroke-width="1"/>
-<text x="832.0" y="580.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">100</text>
-<text x="80.0" y="124.0" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">100</text>
+<rect x="481.5" y="120.0" width="248.5" height="170.8" fill="#ECFDF5" fill-opacity="0.65"/>
+<text x="605.8" y="281.2" text-anchor="middle" fill="#047857" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700">High-Parsability &amp; High-Practicality Zone</text>
+<line x1="133.7" y1="120.0" x2="133.7" y2="564.0" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="84.0" y1="529.8" x2="730.0" y2="529.8" stroke="#E2E8F0" stroke-width="1"/>
+<text x="133.7" y="584.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">40</text>
+<text x="74.0" y="533.8" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">40</text>
+<line x1="233.1" y1="120.0" x2="233.1" y2="564.0" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="84.0" y1="461.5" x2="730.0" y2="461.5" stroke="#E2E8F0" stroke-width="1"/>
+<text x="233.1" y="584.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">50</text>
+<text x="74.0" y="465.5" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">50</text>
+<line x1="332.5" y1="120.0" x2="332.5" y2="564.0" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="84.0" y1="393.2" x2="730.0" y2="393.2" stroke="#E2E8F0" stroke-width="1"/>
+<text x="332.5" y="584.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">60</text>
+<text x="74.0" y="397.2" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">60</text>
+<line x1="431.8" y1="120.0" x2="431.8" y2="564.0" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="84.0" y1="324.9" x2="730.0" y2="324.9" stroke="#E2E8F0" stroke-width="1"/>
+<text x="431.8" y="584.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">70</text>
+<text x="74.0" y="328.9" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">70</text>
+<line x1="531.2" y1="120.0" x2="531.2" y2="564.0" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="84.0" y1="256.6" x2="730.0" y2="256.6" stroke="#E2E8F0" stroke-width="1"/>
+<text x="531.2" y="584.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">80</text>
+<text x="74.0" y="260.6" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">80</text>
+<line x1="630.6" y1="120.0" x2="630.6" y2="564.0" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="84.0" y1="188.3" x2="730.0" y2="188.3" stroke="#E2E8F0" stroke-width="1"/>
+<text x="630.6" y="584.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">90</text>
+<text x="74.0" y="192.3" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">90</text>
+<line x1="730.0" y1="120.0" x2="730.0" y2="564.0" stroke="#E2E8F0" stroke-width="1"/>
+<line x1="84.0" y1="120.0" x2="730.0" y2="120.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="730.0" y="584.0" text-anchor="middle" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">100</text>
+<text x="74.0" y="124.0" text-anchor="end" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">100</text>
 
-<line x1="432.4" y1="190.7" x2="729.4" y2="198.6" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>
-<line x1="255.2" y1="437.4" x2="647.4" y2="230.0" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>
-<line x1="362.0" y1="313.3" x2="601.3" y2="208.0" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>
-<line x1="302.7" y1="314.9" x2="572.1" y2="248.9" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>
-<line x1="242.5" y1="464.1" x2="710.6" y2="170.3" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>
-<line x1="471.4" y1="242.6" x2="662.6" y2="162.4" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>
-<line x1="302.4" y1="280.3" x2="471.9" y2="248.9" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>
-<line x1="541.7" y1="148.3" x2="756.1" y2="167.1" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>
-<line x1="580.8" y1="230.0" x2="770.6" y2="156.1" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>
-<line x1="540.4" y1="160.9" x2="674.8" y2="171.9" stroke="#94A3B8" stroke-width="1.3" stroke-dasharray="4,4" opacity="0.8"/>
+<line x1="354.3" y1="196.8" x2="633.6" y2="205.4" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="187.8" y1="465.0" x2="556.4" y2="239.5" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="288.1" y1="330.0" x2="513.2" y2="215.6" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="232.4" y1="331.8" x2="485.7" y2="260.0" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="175.8" y1="494.0" x2="615.9" y2="174.6" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="391.0" y1="253.2" x2="570.7" y2="166.1" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="232.1" y1="294.2" x2="391.5" y2="260.0" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="457.1" y1="150.7" x2="658.6" y2="171.2" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="493.9" y1="239.5" x2="672.2" y2="159.3" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
+<line x1="455.8" y1="164.4" x2="582.3" y2="176.4" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
 
-<polyline points="541.7,148.3 770.6,156.1" fill="none" stroke="#059669" stroke-width="2.6" stroke-dasharray="7,4"/>
-<line x1="729.4" y1="198.6" x2="818" y2="221" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="729.4" cy="198.6" r="8.6" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="815" y="224" text-anchor="end" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">1A SVH: Poly Beal + 65 Lean</text>
-<line x1="432.4" y1="190.7" x2="410" y2="197" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="432.4" cy="190.7" r="12.1" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="407" y="200" text-anchor="end" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">1A Ext: Mason-Stothers / FLT</text>
-<line x1="647.4" y1="230.0" x2="816" y2="253" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="647.4" cy="230.0" r="7.5" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="813" y="256" text-anchor="end" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">1B SVH: Wronskian Wall</text>
-<line x1="255.2" y1="437.4" x2="308" y2="431" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="255.2" cy="437.4" r="11.1" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="311" y="434" text-anchor="start" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">1B Ext: Buium p-Deriv.</text>
-<line x1="601.3" y1="208.0" x2="558" y2="225" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="601.3" cy="208.0" r="8.3" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="555" y="228" text-anchor="end" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">2A SVH: A03 (6-&gt;3)</text>
-<line x1="362.0" y1="313.3" x2="406" y2="333" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="362.0" cy="313.3" r="10.9" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="409" y="336" text-anchor="start" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">2A Ext: FNS (2020) &amp; BCDF</text>
-<line x1="572.1" y1="248.9" x2="680" y2="287" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="572.1" cy="248.9" r="7.2" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="683" y="290" text-anchor="start" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">2B SVH: Z0(11) &amp; A08</text>
-<line x1="302.7" y1="314.9" x2="268" y2="339" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="302.7" cy="314.9" r="11.9" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="265" y="342" text-anchor="end" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">2B Ext: BDMTV (2019)</text>
-<line x1="710.6" y1="170.3" x2="648" y2="167" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="710.6" cy="170.3" r="7.7" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="645" y="170" text-anchor="end" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">3A SVH: Proof-Collision</text>
-<line x1="242.5" y1="464.1" x2="294" y2="471" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="242.5" cy="464.1" r="11.9" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="297" y="474" text-anchor="start" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">3A Ext: Pasten (2024) abc</text>
-<line x1="662.6" y1="162.4" x2="602" y2="141" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="662.6" cy="162.4" r="6.5" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="599" y="144" text-anchor="end" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">3B SVH: Gen-8 NEON</text>
-<line x1="471.4" y1="242.6" x2="392" y2="271" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="471.4" cy="242.6" r="9.5" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="389" y="274" text-anchor="end" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">3B Ext: Norvig / ABC@Home</text>
-<line x1="471.9" y1="248.9" x2="542" y2="301" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="471.9" cy="248.9" r="7.7" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="545" y="304" text-anchor="start" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">4A SVH: Eisenstein HGM</text>
-<line x1="302.4" y1="280.3" x2="280" y2="293" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="302.4" cy="280.3" r="11.3" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="277" y="296" text-anchor="end" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">4A Ext: BCM / LMFDB / PVT</text>
-<line x1="756.1" y1="167.1" x2="820" y2="171" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="756.1" cy="167.1" r="8.6" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="817" y="174" text-anchor="end" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">4B SVH: Ch03 pFq/3F2</text>
-<line x1="541.7" y1="148.3" x2="470" y2="145" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="541.7" cy="148.3" r="12.2" fill="#4F46E5" fill-opacity="0.88" stroke="#059669" stroke-width="3.0"/>
-<text x="467" y="148" text-anchor="end" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">4B Ext: PWZ (A=B) &amp; DLMF</text>
-<line x1="770.6" y1="156.1" x2="820" y2="143" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="770.6" cy="156.1" r="8.3" fill="#0891B2" fill-opacity="0.88" stroke="#059669" stroke-width="3.0"/>
-<text x="817" y="146" text-anchor="end" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">5A SVH: Argand 4,444</text>
-<line x1="580.8" y1="230.0" x2="468" y2="237" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="580.8" cy="230.0" r="11.6" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="465" y="240" text-anchor="end" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">5A Ext: Needham VCA</text>
-<line x1="674.8" y1="171.9" x2="602" y2="197" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="674.8" cy="171.9" r="7.9" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="599" y="200" text-anchor="end" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">5B SVH: Newsvendor/360</text>
-<line x1="540.4" y1="160.9" x2="470" y2="171" stroke="#94A3B8" stroke-width="1.0" opacity="0.75"/>
-<circle cx="540.4" cy="160.9" r="12.0" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.6"/>
-<text x="467" y="174" text-anchor="end" fill="#312E81" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">5B Ext: AHM / Simpson / HZ</text>
+<polyline points="457.1,150.7 672.2,159.3" fill="none" stroke="#059669" stroke-width="2.6" stroke-dasharray="7,4"/>
+<line x1="633.6" y1="205.4" x2="657.6" y2="215.4" stroke="#0891B2" stroke-width="1.0" opacity="0.65"/>
+<circle cx="633.6" cy="205.4" r="7.9" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="644.6" y="207.9" width="26.0" height="15.0" rx="4" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.0"/>
+<text x="657.6" y="218.9" text-anchor="middle" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">1A</text>
+<line x1="354.3" y1="196.8" x2="328.3" y2="184.8" stroke="#4F46E5" stroke-width="1.0" opacity="0.65"/>
+<circle cx="354.3" cy="196.8" r="10.7" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="315.3" y="177.3" width="26.0" height="15.0" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.0"/>
+<text x="328.3" y="188.3" text-anchor="middle" fill="#312E81" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">1A</text>
+<line x1="556.4" y1="239.5" x2="580.4" y2="251.5" stroke="#0891B2" stroke-width="1.0" opacity="0.65"/>
+<circle cx="556.4" cy="239.5" r="7.1" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="567.4" y="244.0" width="26.0" height="15.0" rx="4" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.0"/>
+<text x="580.4" y="255.0" text-anchor="middle" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">1B</text>
+<line x1="187.8" y1="465.0" x2="215.8" y2="451.0" stroke="#4F46E5" stroke-width="1.0" opacity="0.65"/>
+<circle cx="187.8" cy="465.0" r="9.9" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="202.8" y="443.5" width="26.0" height="15.0" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.0"/>
+<text x="215.8" y="454.5" text-anchor="middle" fill="#312E81" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">1B</text>
+<line x1="513.2" y1="215.6" x2="485.2" y2="201.6" stroke="#0891B2" stroke-width="1.0" opacity="0.65"/>
+<circle cx="513.2" cy="215.6" r="7.7" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="472.2" y="194.1" width="26.0" height="15.0" rx="4" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.0"/>
+<text x="485.2" y="205.1" text-anchor="middle" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">2A</text>
+<line x1="288.1" y1="330.0" x2="312.1" y2="344.0" stroke="#4F46E5" stroke-width="1.0" opacity="0.65"/>
+<circle cx="288.1" cy="330.0" r="9.8" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="299.1" y="336.5" width="26.0" height="15.0" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.0"/>
+<text x="312.1" y="347.5" text-anchor="middle" fill="#312E81" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">2A</text>
+<line x1="485.7" y1="260.0" x2="485.7" y2="282.0" stroke="#0891B2" stroke-width="1.0" opacity="0.65"/>
+<circle cx="485.7" cy="260.0" r="6.8" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="472.7" y="274.5" width="26.0" height="15.0" rx="4" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.0"/>
+<text x="485.7" y="285.5" text-anchor="middle" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">2B</text>
+<line x1="232.4" y1="331.8" x2="206.4" y2="345.8" stroke="#4F46E5" stroke-width="1.0" opacity="0.65"/>
+<circle cx="232.4" cy="331.8" r="10.5" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="193.4" y="338.3" width="26.0" height="15.0" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.0"/>
+<text x="206.4" y="349.3" text-anchor="middle" fill="#312E81" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">2B</text>
+<line x1="615.9" y1="174.6" x2="621.9" y2="150.6" stroke="#0891B2" stroke-width="1.0" opacity="0.65"/>
+<circle cx="615.9" cy="174.6" r="7.2" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="608.9" y="143.1" width="26.0" height="15.0" rx="4" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.0"/>
+<text x="621.9" y="154.1" text-anchor="middle" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">3A</text>
+<line x1="175.8" y1="494.0" x2="203.8" y2="508.0" stroke="#4F46E5" stroke-width="1.0" opacity="0.65"/>
+<circle cx="175.8" cy="494.0" r="10.5" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="190.8" y="500.5" width="26.0" height="15.0" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.0"/>
+<text x="203.8" y="511.5" text-anchor="middle" fill="#312E81" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">3A</text>
+<line x1="570.7" y1="166.1" x2="544.7" y2="150.1" stroke="#0891B2" stroke-width="1.0" opacity="0.65"/>
+<circle cx="570.7" cy="166.1" r="6.3" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="531.7" y="142.6" width="26.0" height="15.0" rx="4" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.0"/>
+<text x="544.7" y="153.6" text-anchor="middle" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">3B</text>
+<line x1="391.0" y1="253.2" x2="363.0" y2="239.2" stroke="#4F46E5" stroke-width="1.0" opacity="0.65"/>
+<circle cx="391.0" cy="253.2" r="8.7" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="350.0" y="231.7" width="26.0" height="15.0" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.0"/>
+<text x="363.0" y="242.7" text-anchor="middle" fill="#312E81" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">3B</text>
+<line x1="391.5" y1="260.0" x2="417.5" y2="274.0" stroke="#0891B2" stroke-width="1.0" opacity="0.65"/>
+<circle cx="391.5" cy="260.0" r="7.2" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="404.5" y="266.5" width="26.0" height="15.0" rx="4" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.0"/>
+<text x="417.5" y="277.5" text-anchor="middle" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">4A</text>
+<line x1="232.1" y1="294.2" x2="256.1" y2="280.2" stroke="#4F46E5" stroke-width="1.0" opacity="0.65"/>
+<circle cx="232.1" cy="294.2" r="10.0" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="243.1" y="272.7" width="26.0" height="15.0" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.0"/>
+<text x="256.1" y="283.7" text-anchor="middle" fill="#312E81" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">4A</text>
+<line x1="658.6" y1="171.2" x2="686.6" y2="181.2" stroke="#0891B2" stroke-width="1.0" opacity="0.65"/>
+<circle cx="658.6" cy="171.2" r="7.9" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="673.6" y="173.7" width="26.0" height="15.0" rx="4" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.0"/>
+<text x="686.6" y="184.7" text-anchor="middle" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">4B</text>
+<line x1="457.1" y1="150.7" x2="425.1" y2="142.7" stroke="#4F46E5" stroke-width="1.0" opacity="0.65"/>
+<circle cx="457.1" cy="150.7" r="10.7" fill="#4F46E5" fill-opacity="0.88" stroke="#059669" stroke-width="2.8"/>
+<rect x="412.1" y="135.2" width="26.0" height="15.0" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.0"/>
+<text x="425.1" y="146.2" text-anchor="middle" fill="#312E81" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">4B</text>
+<line x1="672.2" y1="159.3" x2="696.2" y2="145.3" stroke="#0891B2" stroke-width="1.0" opacity="0.65"/>
+<circle cx="672.2" cy="159.3" r="7.7" fill="#0891B2" fill-opacity="0.88" stroke="#059669" stroke-width="2.8"/>
+<rect x="683.2" y="137.8" width="26.0" height="15.0" rx="4" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.0"/>
+<text x="696.2" y="148.8" text-anchor="middle" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">5A</text>
+<line x1="493.9" y1="239.5" x2="517.9" y2="253.5" stroke="#4F46E5" stroke-width="1.0" opacity="0.65"/>
+<circle cx="493.9" cy="239.5" r="10.3" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="504.9" y="246.0" width="26.0" height="15.0" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.0"/>
+<text x="517.9" y="257.0" text-anchor="middle" fill="#312E81" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">5A</text>
+<line x1="582.3" y1="176.4" x2="554.3" y2="186.4" stroke="#0891B2" stroke-width="1.0" opacity="0.65"/>
+<circle cx="582.3" cy="176.4" r="7.4" fill="#0891B2" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="541.3" y="178.9" width="26.0" height="15.0" rx="4" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.0"/>
+<text x="554.3" y="189.9" text-anchor="middle" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">5B</text>
+<line x1="455.8" y1="164.4" x2="427.8" y2="172.4" stroke="#4F46E5" stroke-width="1.0" opacity="0.65"/>
+<circle cx="455.8" cy="164.4" r="10.6" fill="#4F46E5" fill-opacity="0.88" stroke="#FFFFFF" stroke-width="1.5"/>
+<rect x="414.8" y="164.9" width="26.0" height="15.0" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.0"/>
+<text x="427.8" y="175.9" text-anchor="middle" fill="#312E81" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700">5B</text>
 
 
 <!-- Axes Labels -->
-<text x="462.0" y="608.0" text-anchor="middle" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Parsability Index P (Prerequisite Accessibility + Compactness + Verification + Traceability)</text>
-<text x="28" y="340.0" text-anchor="middle" transform="rotate(-90 28 340.0)" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Practicality Index R (Explicitness + Speed + Tooling + Transfer)</text>
+<text x="407.0" y="612.0" text-anchor="middle" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Parsability Index P (Accessibility + Compactness + Verification + Traceability)</text>
+<text x="26" y="342.0" text-anchor="middle" transform="rotate(-90 26 342.0)" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Practicality Index R (Explicitness + Speed + Tooling + Transfer)</text>
 
-<!-- Right Legend & Pareto Sidebar -->
-<rect x="854" y="120" width="242" height="440" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
-<text x="872" y="148" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">Legend &amp; Frontier Readout</text>
-<circle cx="884" cy="176" r="8" fill="#0891B2"/>
-<text x="900" y="181" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">SVH Frameworks (10)</text>
-<circle cx="884" cy="204" r="8" fill="#4F46E5"/>
-<text x="900" y="209" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">External Peers (10)</text>
-<circle cx="884" cy="232" r="8" fill="#FFFFFF" stroke="#059669" stroke-width="3"/>
-<text x="900" y="237" fill="#047857" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">2D (P, R) Pareto Optimal</text>
-<line x1="874" y1="258" x2="896" y2="258" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4,4"/>
-<text x="904" y="263" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Head-to-head pair link</text>
+<!-- Right Legend & 10-Pair Code Index -->
+<rect x="748" y="120" width="368" height="444" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="764" y="146" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Legend &amp; Pareto Frontier Summary</text>
+<circle cx="774" cy="170" r="7" fill="#0891B2"/>
+<text x="788" y="174" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">SVH (10)</text>
+<circle cx="876" cy="170" r="7" fill="#4F46E5"/>
+<text x="890" y="174" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">External (10)</text>
+<circle cx="998" cy="170" r="7" fill="#FFFFFF" stroke="#059669" stroke-width="2.8"/>
+<text x="1012" y="174" fill="#047857" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">2D Pareto</text>
 
-<line x1="870" y1="282" x2="1080" y2="282" stroke="#CBD5E1"/>
-<text x="872" y="306" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Bubble Size = Theory Depth T</text>
-<circle cx="886" cy="332" r="7" fill="#94A3B8"/>
-<text x="904" y="336" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">T ~ 60 (Targeted)</text>
-<circle cx="886" cy="360" r="12" fill="#94A3B8"/>
-<text x="904" y="365" fill="#475569" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">T ~ 95 (Foundational)</text>
+<text x="764" y="200" fill="#047857" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">2D (P,R) Leaders: 5A SVH (94.2, 94.2) &amp; 4B Ext (72.5, 95.5)</text>
+<text x="764" y="220" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">3D (P,R,T) Set: 3 SVH (1A, 4B, 5A) + 2 Ext (4B, 5A)</text>
+<text x="764" y="240" fill="#64748B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">Bubble radius scales with T (6px at T=57 to 11px at T=98)</text>
 
-<line x1="870" y1="386" x2="1080" y2="386" stroke="#CBD5E1"/>
-<text x="872" y="410" fill="#047857" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">2D (P, R) Pareto Leaders</text>
-<text x="872" y="434" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">4B External: P=72.5 R=95.5</text>
-  <text x="872" y="458" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11">5A SVH: P=94.2 R=94.2</text>
+<line x1="762" y1="254" x2="1102" y2="254" stroke="#CBD5E1"/>
+<text x="762" y="272" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">ID</text>
+<text x="795" y="272" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">SVH FRAMEWORK (TEAL)</text>
+<text x="954" y="272" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700">EXTERNAL PEER (INDIGO)</text>
+<rect x="762" y="278" width="26" height="17" rx="4" fill="#0F172A"/>
+<text x="775" y="290" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">1A</text>
+<text x="795" y="290" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Poly Beal + 65 Lean</text>
+<text x="954" y="290" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Mason-Stothers / FLT</text>
+<rect x="762" y="304" width="26" height="17" rx="4" fill="#0F172A"/>
+<text x="775" y="316" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">1B</text>
+<text x="795" y="316" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Wronskian Wall</text>
+<text x="954" y="316" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Buium p-Derivations</text>
+<rect x="762" y="330" width="26" height="17" rx="4" fill="#0F172A"/>
+<text x="775" y="342" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">2A</text>
+<text x="795" y="342" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">A03 Twist (6 to 3)</text>
+<text x="954" y="342" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">FNS (2020) &amp; BCDF</text>
+<rect x="762" y="356" width="26" height="17" rx="4" fill="#0F172A"/>
+<text x="775" y="368" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">2B</text>
+<text x="795" y="368" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Z0(11) &amp; A08 Audit</text>
+<text x="954" y="368" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">BDMTV (2019) / Jaswal</text>
+<rect x="762" y="382" width="26" height="17" rx="4" fill="#0F172A"/>
+<text x="775" y="394" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">3A</text>
+<text x="795" y="394" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Proof-Collision Inv.</text>
+<text x="954" y="394" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Pasten (2024) abc</text>
+<rect x="762" y="408" width="26" height="17" rx="4" fill="#0F172A"/>
+<text x="775" y="420" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">3B</text>
+<text x="795" y="420" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Gen-8 3.90T/s NEON</text>
+<text x="954" y="420" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Norvig / ABC@Home</text>
+<rect x="762" y="434" width="26" height="17" rx="4" fill="#0F172A"/>
+<text x="775" y="446" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">4A</text>
+<text x="795" y="446" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Zero-Wall HGM (77)</text>
+<text x="954" y="446" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">BCM / LMFDB / PVT</text>
+<rect x="762" y="460" width="26" height="17" rx="4" fill="#0F172A"/>
+<text x="775" y="472" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">4B</text>
+<text x="795" y="472" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Ch03 Rational-&gt;pFq</text>
+<text x="954" y="472" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">PWZ (A=B) &amp; DLMF</text>
+<rect x="762" y="486" width="26" height="17" rx="4" fill="#0F172A"/>
+<text x="775" y="498" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">5A</text>
+<text x="795" y="498" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Argand 4,444 + 3D</text>
+<text x="954" y="498" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Needham Visual CA</text>
+<rect x="762" y="512" width="26" height="17" rx="4" fill="#0F172A"/>
+<text x="775" y="524" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">5B</text>
+<text x="795" y="524" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">Newsvendor / 360-F</text>
+<text x="954" y="524" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">AHM / Simpson / HZ</text>
 
-<text x="872" y="520" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">3D (P, R, T) Pareto Count:</text>
-<text x="872" y="540" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">3 SVH + 2 External</text>
 
 </svg>

@@ -51,7 +51,7 @@
 <text x="44" y="316" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">SVH Rank-3 (3,4,13) q=313 (Measured)</text>
 <rect x="44" y="326" width="460" height="22" rx="5" fill="#E2E8F0"/>
 <rect x="44" y="326" width="405" height="22" rx="5" fill="#0284C7"/>
-<text x="366" y="342" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">149/169 (88.2%)</text>
+<text x="246" y="342" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">149/169 (88.2%)</text>
 
 <text x="44" y="376" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Classical Frey Elliptic Trace Saturation</text>
 <rect x="44" y="386" width="460" height="22" rx="5" fill="#E2E8F0"/>
