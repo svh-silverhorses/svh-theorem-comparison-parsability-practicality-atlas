@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 640" width="1120" height="640" role="img" aria-label="SVH Comparative Theorem Atlas 4-Layer Reader Blueprint">
+  <title>SVH Comparative Theorem Atlas 4-Layer Reader Blueprint</title>
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="60%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="svhBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="extBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="cmpBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E7490"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1120" height="640" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="16" y="16" width="1088" height="74" rx="10" fill="url(#hdrGrad)"/>
+<text x="36" y="48" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">SVH Comparative Theorem Atlas — 4-Layer Reader Blueprint</text>
+<text x="36" y="73" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">How to read every head-to-head comparison, derived score (P, R, T, U), and Pareto verdict across 10 pairs (20 frameworks)</text>
+
+
+<!-- Layer 1 Card -->
+<rect x="24" y="108" width="526" height="218" rx="12" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.5"/>
+<text x="44" y="138" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">1. Parsability Index P (0 to 100)</text>
+<text x="44" y="162" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5">P = 100 * (0.30 p1 + 0.20 p2 + 0.25 p3 + 0.25 p4)</text>
+<text x="44" y="188" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">p1 Prerequisite Stack: (6 - D_prereq) / 5  (D = 1 HS to 5 Frontier)</text>
+<text x="44" y="210" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">p2 Structural Compactness: 1 / (1 + 0.65 ln(1 + L_eff / 25))</text>
+<text x="44" y="232" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">p3 Verification Clarity: Lean 4 kernel (1.00) vs GRH/preprint (0.50)</text>
+<text x="44" y="254" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">p4 Constructive Trace: Explicit step-by-step recipe vs ineffective</text>
+<rect x="44" y="272" width="486" height="38" rx="8" fill="#FFFFFF" stroke="#A5F3FC"/>
+<text x="58" y="296" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700">10-Pair Mean: SVH 83.7  vs  External 59.4  (SVH +24.3)</text>
+
+<!-- Layer 2 Card -->
+<rect x="570" y="108" width="526" height="218" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.5"/>
+<text x="590" y="138" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">2. Practicality Index R (0 to 100)</text>
+<text x="590" y="162" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5">R = 100 * (0.25 r1 + 0.25 r2 + 0.25 r3 + 0.25 r4)</text>
+<text x="590" y="188" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">r1 Explicit Constants: Zero-O(.) exact bounds vs asymptotic existence</text>
+<text x="590" y="210" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">r2 Execution Speed: O(1) SIMD / closed form vs deg-36 class groups</text>
+<text x="590" y="232" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">r3 Deployable Tooling: Open code, CSVs, Lean CI, 3D Studio, CAS</text>
+<text x="590" y="254" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">r4 Cross-Domain Transfer: OR, optics, teaching, infinite families</text>
+<rect x="590" y="272" width="486" height="38" rx="8" fill="#FFFFFF" stroke="#C7D2FE"/>
+<text x="604" y="296" fill="#3730A3" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700">10-Pair Mean: SVH 87.9  vs  External 74.8  (SVH +13.0)</text>
+
+<!-- Layer 3 Card -->
+<rect x="24" y="344" width="526" height="218" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+<text x="44" y="374" fill="#B45309" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">3. Theoretical Scope &amp; Unconditional Depth T (0 to 100)</text>
+<text x="44" y="398" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5">T = 100 * (0.30 t1 + 0.25 t2 + 0.20 t3 + 0.25 t4)</text>
+<text x="44" y="424" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">t1 Unconditional Closure: Full Z resolution vs conditional bridge</text>
+<text x="44" y="446" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">t2 Mathematical Generality: Broad universal theory vs targeted slice</text>
+<text x="44" y="468" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">t3 Peer-Reviewed Validation: Annals / Invent. / Nobel-tier benchmarks</text>
+<text x="44" y="490" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">t4 Open Bottleneck Impact: Closes long-standing research walls</text>
+<rect x="44" y="508" width="486" height="38" rx="8" fill="#FFFFFF" stroke="#FDE68A"/>
+<text x="58" y="532" fill="#B45309" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700">10-Pair Mean: External 92.5  vs  SVH 66.5  (Ext +26.0)</text>
+
+<!-- Layer 4 Card -->
+<rect x="570" y="344" width="526" height="218" rx="12" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+<text x="590" y="374" fill="#047857" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700">4. Overall Usefulness U(w) &amp; Complementarity Verdict</text>
+<text x="590" y="398" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5">U_geo(w) = P^wP * R^wR * T^wT  &lt;=  U_lin(w)   (AM-GM)</text>
+<text x="590" y="424" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Educator (55/30/15):   SVH leads (82.0 vs 67.8)</text>
+<text x="590" y="446" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Engineer (25/55/20):   SVH leads (82.0 vs 73.4)</text>
+<text x="590" y="468" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Researcher (15/25/60): External leads (81.6 vs 73.7)</text>
+<text x="590" y="490" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13">Balanced (35/35/30):   SVH 79.4 vs Ext 73.2 (Nash Geo)</text>
+<rect x="590" y="508" width="486" height="38" rx="8" fill="#FFFFFF" stroke="#A7F3D0"/>
+<text x="604" y="532" fill="#047857" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="700">Joint Composite Pipeline: 86.6 Balanced Nash (Dominates All)</text>
+
+<!-- Footer Strip -->
+<rect x="24" y="578" width="1072" height="44" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="560" y="605" text-anchor="middle" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Two SVH Repos Audited (65 Lean 4 Proofs + 4,444-Clock Atlas + Ch03 + 3D Studio) vs. 10 Verified External Landmark Groups</text>
+
+</svg>

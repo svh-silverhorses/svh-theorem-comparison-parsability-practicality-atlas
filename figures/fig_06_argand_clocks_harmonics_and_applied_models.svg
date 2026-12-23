@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 634" width="1100" height="634" role="img" aria-label="Domain 5 Visual Complex Analysis Argand Clocks and Applied Models Comparison">
+  <title>Domain 5 Visual Complex Analysis Argand Clocks and Applied Models Comparison</title>
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="60%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="svhBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="extBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="cmpBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E7490"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1100" height="634" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="16" y="16" width="1068" height="74" rx="10" fill="url(#hdrGrad)"/>
+<text x="36" y="48" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Domain 5: Visual Complex Analysis, Argand Clocks &amp; Applied Models</text>
+<text x="36" y="73" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Comparing SVH 7-Step Protocol, 4,444-Clock Atlas &amp; 360-Harmonic Studio vs. Needham, Arrow-Harris-Marschak, Simpson &amp; Hillery-Zubairy</text>
+
+<rect x="24" y="148" width="1052" height="92" rx="10" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.4"/>
+<text x="42" y="174" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">5A: SVH Argand Clocks &amp; 4,444 Atlas</text>
+<text x="42" y="196" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Deterministic Ruby-verified catalog (4,444 rows), 29 SVGs &amp; zero-dep 3D studio</text>
+<text x="42" y="220" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">Educator U=90.0  |  Engineer U=88.7  |  Researcher U=78.6</text>
+<text x="582" y="175" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">P</text>
+<rect x="604" y="162" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="162" width="357.9" height="17" rx="4" fill="#0891B2"/>
+<text x="994" y="175" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">94.2</text>
+<text x="582" y="201" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">R</text>
+<rect x="604" y="188" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="188" width="358.2" height="17" rx="4" fill="#059669"/>
+<text x="994" y="201" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">94.2</text>
+<text x="582" y="227" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">T</text>
+<rect x="604" y="214" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="214" width="264.9" height="17" rx="4" fill="#D97706"/>
+<text x="994" y="227" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">69.7</text>
+<rect x="24" y="256" width="1052" height="92" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.4"/>
+<text x="42" y="282" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">5A: Needham Visual Complex Analysis</text>
+<text x="42" y="304" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Canonical peer-acclaimed geometric complex analysis textbook (25th Anniv. Ed.)</text>
+<text x="42" y="328" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">Educator U=80.5  |  Engineer U=83.0  |  Researcher U=88.1</text>
+<text x="582" y="283" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">P</text>
+<rect x="604" y="270" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="270" width="289.7" height="17" rx="4" fill="#0891B2"/>
+<text x="994" y="283" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">76.2</text>
+<text x="582" y="309" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">R</text>
+<rect x="604" y="296" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="296" width="313.5" height="17" rx="4" fill="#059669"/>
+<text x="994" y="309" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">82.5</text>
+<text x="582" y="335" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">T</text>
+<rect x="604" y="322" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="322" width="356.4" height="17" rx="4" fill="#D97706"/>
+<text x="994" y="335" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">93.8</text>
+<rect x="24" y="364" width="1052" height="92" rx="10" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.4"/>
+<text x="42" y="390" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">5B: SVH Newsvendor / 360-Filter / W6</text>
+<text x="42" y="412" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Exact closed-form identities + interactive 3D harmonic filter (H=1..360, 72 primes)</text>
+<text x="42" y="436" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">Educator U=84.0  |  Engineer U=84.6  |  Researcher U=75.3</text>
+<text x="582" y="391" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">P</text>
+<rect x="604" y="378" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="378" width="323.5" height="17" rx="4" fill="#0891B2"/>
+<text x="994" y="391" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">85.1</text>
+<text x="582" y="417" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">R</text>
+<rect x="604" y="404" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="404" width="348.6" height="17" rx="4" fill="#059669"/>
+<text x="994" y="417" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">91.8</text>
+<text x="582" y="443" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">T</text>
+<rect x="604" y="430" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="430" width="255.4" height="17" rx="4" fill="#D97706"/>
+<text x="994" y="443" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">67.2</text>
+<rect x="24" y="472" width="1052" height="92" rx="10" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.4"/>
+<text x="42" y="498" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">5B: AHM / Simpson / Hillery-Zubairy</text>
+<text x="42" y="520" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Nobel-tier industrial OR + foundational quantum optics separability inequalities</text>
+<text x="42" y="544" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">Educator U=81.6  |  Engineer U=88.2  |  Researcher U=91.6</text>
+<text x="582" y="499" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">P</text>
+<rect x="604" y="486" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="486" width="275.2" height="17" rx="4" fill="#0891B2"/>
+<text x="994" y="499" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">72.4</text>
+<text x="582" y="525" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">R</text>
+<rect x="604" y="512" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="512" width="355.3" height="17" rx="4" fill="#059669"/>
+<text x="994" y="525" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">93.5</text>
+<text x="582" y="551" fill="#334155" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">T</text>
+<rect x="604" y="538" width="380" height="17" rx="4" fill="#FFFFFF" stroke="#CBD5E1"/>
+<rect x="604" y="538" width="365.9" height="17" rx="4" fill="#D97706"/>
+<text x="994" y="551" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">96.3</text>
+
+<rect x="24" y="582" width="1052" height="36" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+<text x="550" y="605" text-anchor="middle" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Key Insight: SVH wins Parsability &amp; Interactive Pedagogy (+17.9 P vs Needham); External Classics win Universal Industrial &amp; Physical Scope</text>
+
+</svg>

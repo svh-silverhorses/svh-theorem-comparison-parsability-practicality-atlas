@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 622" width="1100" height="622" role="img" aria-label="Domain 4 Hypergeometric Motives and Rational-to-Hypergeometric Series Comparison">
+  <title>Domain 4 Hypergeometric Motives and Rational-to-Hypergeometric Series Comparison</title>
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="60%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="svhBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="extBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="cmpBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E7490"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1100" height="622" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="16" y="16" width="1068" height="74" rx="10" fill="url(#hdrGrad)"/>
+<text x="36" y="48" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Domain 4: Hypergeometric Motives (Pair 4A) &amp; Rational-to-pFq Algorithms (Pair 4B)</text>
+<text x="36" y="73" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Left: Zero-Wall Eisenstein motive trace sparsity vs. BCM / PVT; Right: SVH Ch03 constructive ladder vs. PWZ (A=B) &amp; DLMF</text>
+
+
+<!-- Left Panel: Pair 4A -->
+<rect x="24" y="108" width="516" height="494" rx="12" fill="#F8FAFC" stroke="#0891B2" stroke-width="1.5"/>
+<text x="44" y="138" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Pair 4A: Zero-Wall Hypergeometric Motives (gamma in Z)</text>
+<text x="44" y="160" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Trace coverage modulo p (lower % = stronger Kraus elimination power)</text>
+
+<!-- Trace Sparsity Bars -->
+<text x="44" y="196" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">SVH Rank-3 (3,4,13) q=37 (Pigeonhole)</text>
+<rect x="44" y="206" width="460" height="22" rx="5" fill="#E2E8F0"/>
+<rect x="44" y="206" width="95" height="22" rx="5" fill="#059669"/>
+<text x="148" y="222" fill="#047857" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">&lt;= 35/169 (20.7%)</text>
+
+<text x="44" y="256" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">SVH Rank-3 (3,4,13) q=157 (Measured)</text>
+<rect x="44" y="266" width="460" height="22" rx="5" fill="#E2E8F0"/>
+<rect x="44" y="266" width="261" height="22" rx="5" fill="#0891B2"/>
+<text x="314" y="282" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">96/169 (56.8%)</text>
+
+<text x="44" y="316" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">SVH Rank-3 (3,4,13) q=313 (Measured)</text>
+<rect x="44" y="326" width="460" height="22" rx="5" fill="#E2E8F0"/>
+<rect x="44" y="326" width="405" height="22" rx="5" fill="#0284C7"/>
+<text x="366" y="342" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">149/169 (88.2%)</text>
+
+<text x="44" y="376" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Classical Frey Elliptic Trace Saturation</text>
+<rect x="44" y="386" width="460" height="22" rx="5" fill="#E2E8F0"/>
+<rect x="44" y="386" width="460" height="22" rx="5" fill="#DC2626" fill-opacity="0.78"/>
+<text x="274" y="402" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">100% Saturated (Kraus Wall)</text>
+
+<!-- Motive Summary Box -->
+<rect x="44" y="426" width="476" height="158" rx="8" fill="#FFFFFF" stroke="#CBD5E1"/>
+<text x="60" y="450" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">SVH vs. BCM (2015) / RRV-LMFDB / PVT (2025)</text>
+<text x="60" y="472" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">SVH Contribution: 77 zero-wall candidates, Rank-3 (3,4,p) and</text>
+<text x="60" y="490" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Rank-4 (3,5,p) Eisenstein motives (gamma = 0), Lean-checked.</text>
+<text x="60" y="514" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">External Foundation: BCM Gauss sums + LMFDB HGM atlas +</text>
+<text x="60" y="532" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">PVT (arXiv:2512.17845) conditional (5,p,3) closure machinery.</text>
+<text x="60" y="562" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">4A SVH: P = 65.9  |  R = 79.5  |  T = 65.5</text>
+<text x="60" y="578" fill="#3730A3" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">4A Ext: P = 49.9  |  R = 74.5  |  T = 91.4</text>
+
+<!-- Right Panel: Pair 4B -->
+<rect x="560" y="108" width="516" height="494" rx="12" fill="#F8FAFC" stroke="#4F46E5" stroke-width="1.5"/>
+<text x="580" y="138" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">Pair 4B: Rational-to-pFq vs. PWZ (A=B) &amp; DLMF Ch. 16</text>
+<text x="580" y="160" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Side-by-side capability architecture and Planck 3F2 corridor</text>
+
+<rect x="580" y="178" width="476" height="122" rx="8" fill="#ECFEFF" stroke="#0891B2"/>
+<text x="596" y="202" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">SVH Chapter 3 + High-School Companion (D1 Access)</text>
+<text x="596" y="224" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Theorem 3.1: Exact single-term 1F0 dichotomy (a=0 / b=0 / split)</text>
+<text x="596" y="244" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Twin-Disk Duality (|z| &lt; |p| and |z| &gt; |p|) + Stage-4 2F1 collapse</text>
+<text x="596" y="264" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Sharp Planck Bounds: 0.7892 &lt; (G(t)-1)/mu(t) &lt; 187/216 (0.8657)</text>
+<text x="596" y="286" fill="#0E7490" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">P = 92.8  |  R = 92.5  |  T = 71.8  (Strict Educator Leader)</text>
+
+<rect x="580" y="314" width="476" height="122" rx="8" fill="#EEF2FF" stroke="#4F46E5"/>
+<text x="596" y="338" fill="#3730A3" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Petkovsek-Wilf-Zeilberger (A=B) &amp; NIST DLMF Ch. 16</text>
+<text x="596" y="360" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Gosper, Zeilberger creative telescoping, WZ certificates &amp; Hyper</text>
+<text x="596" y="380" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Universal decision procedures for ALL holonomic pFq sums &amp; recurrences</text>
+<text x="596" y="400" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Global CAS standard (Mathematica, Maple, SymPy) + DLMF catalog</text>
+<text x="596" y="422" fill="#3730A3" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">P = 72.5  |  R = 95.5  |  T = 97.6  (Overall Universal Champion)</text>
+
+<rect x="580" y="450" width="476" height="134" rx="8" fill="#ECFDF5" stroke="#059669"/>
+<text x="596" y="474" fill="#047857" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Verdict on Pair 4B (Clear Division of Strengths)</text>
+<text x="596" y="498" fill="#065F46" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Parsability Winner: SVH Ch03 (+20.3 pts) — zero prerequisite wall,</text>
+<text x="596" y="516" fill="#065F46" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">3-Box decoder, 11-class map, and live 3D roots-of-unity visualizer.</text>
+<text x="596" y="540" fill="#065F46" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Universal Engine Winner: PWZ A=B + DLMF (+25.8 T, +3.0 R) —</text>
+<text x="596" y="558" fill="#065F46" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">unmatched symbolic breadth across all combinatorics &amp; physics.</text>
+
+</svg>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 630" width="1100" height="630" role="img" aria-label="Domain 1 Prerequisite Stack Depth vs Formal Verification Transparency">
+  <title>Domain 1 Prerequisite Stack Depth vs Formal Verification Transparency</title>
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="60%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0E7490"/>
+    </linearGradient>
+    <linearGradient id="svhBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0E7490"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="extBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+    <linearGradient id="cmpBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+    <marker id="arrTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E7490"/>
+    </marker>
+    <marker id="arrSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64748B"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="1100" height="630" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+  <rect x="16" y="16" width="1068" height="74" rx="10" fill="url(#hdrGrad)"/>
+<text x="36" y="48" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">Domain 1: Prerequisite Stack Depth vs. Formal Verification Transparency</text>
+<text x="36" y="73" fill="#CBD5E1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400">Why SVH ProofF achieves 100% kernel clarity at D2 while standing on Mathlib4 and exposing the 5-Pillar Integer Chasm</text>
+
+
+<text x="36" y="128" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">THEOREM / FRAMEWORK</text>
+<text x="276" y="128" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">PREREQUISITE STACK (D1 HS to D5 FRONTIER)</text>
+<text x="530" y="128" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">VERIFICATION CLARITY (p3)</text>
+<text x="826" y="128" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">AUDIT ARTIFACT</text>
+<line x1="24" y1="138" x2="1076" y2="138" stroke="#CBD5E1" stroke-width="1.5"/>
+<text x="36" y="174" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">SVH Poly Beal (ProofF)</text>
+<rect x="276" y="157" width="38" height="24" rx="5" fill="#0891B2"/>
+<text x="295" y="173" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D1</text>
+<rect x="320" y="157" width="38" height="24" rx="5" fill="#0891B2"/>
+<text x="339" y="173" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D2</text>
+<rect x="364" y="157" width="38" height="24" rx="5" fill="#E2E8F0"/>
+<text x="383" y="173" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D3</text>
+<rect x="408" y="157" width="38" height="24" rx="5" fill="#E2E8F0"/>
+<text x="427" y="173" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D4</text>
+<rect x="452" y="157" width="38" height="24" rx="5" fill="#E2E8F0"/>
+<text x="471" y="173" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D5</text>
+<rect x="530" y="157" width="230" height="24" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
+<rect x="530" y="157" width="230.0" height="24" rx="5" fill="#0891B2" fill-opacity="0.88"/>
+<text x="772" y="174" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">100%</text>
+<text x="826" y="174" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">20 LOC Lean 4</text>
+<text x="36" y="230" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">SVH 65/65 Kernel Suite</text>
+<rect x="276" y="213" width="38" height="24" rx="5" fill="#0E7490"/>
+<text x="295" y="229" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D1</text>
+<rect x="320" y="213" width="38" height="24" rx="5" fill="#0E7490"/>
+<text x="339" y="229" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D2</text>
+<rect x="364" y="213" width="38" height="24" rx="5" fill="#0E7490"/>
+<text x="383" y="229" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D3</text>
+<rect x="408" y="213" width="38" height="24" rx="5" fill="#E2E8F0"/>
+<text x="427" y="229" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D4</text>
+<rect x="452" y="213" width="38" height="24" rx="5" fill="#E2E8F0"/>
+<text x="471" y="229" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D5</text>
+<rect x="530" y="213" width="230" height="24" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
+<rect x="530" y="213" width="230.0" height="24" rx="5" fill="#0E7490" fill-opacity="0.88"/>
+<text x="772" y="230" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">100%</text>
+<text x="826" y="230" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">1,314 LOC Lean 4</text>
+<text x="36" y="286" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">SVH Wronskian Wall (Mon III)</text>
+<rect x="276" y="269" width="38" height="24" rx="5" fill="#06B6D4"/>
+<text x="295" y="285" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D1</text>
+<rect x="320" y="269" width="38" height="24" rx="5" fill="#06B6D4"/>
+<text x="339" y="285" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D2</text>
+<rect x="364" y="269" width="38" height="24" rx="5" fill="#E2E8F0"/>
+<text x="383" y="285" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D3</text>
+<rect x="408" y="269" width="38" height="24" rx="5" fill="#E2E8F0"/>
+<text x="427" y="285" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D4</text>
+<rect x="452" y="269" width="38" height="24" rx="5" fill="#E2E8F0"/>
+<text x="471" y="285" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D5</text>
+<rect x="530" y="269" width="230" height="24" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
+<rect x="530" y="269" width="195.5" height="24" rx="5" fill="#06B6D4" fill-opacity="0.88"/>
+<text x="772" y="286" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">85%</text>
+<text x="826" y="286" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Reyssat 10^155.5</text>
+<text x="36" y="342" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Mason-Stothers + Mathlib4</text>
+<rect x="276" y="325" width="38" height="24" rx="5" fill="#4F46E5"/>
+<text x="295" y="341" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D1</text>
+<rect x="320" y="325" width="38" height="24" rx="5" fill="#4F46E5"/>
+<text x="339" y="341" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D2</text>
+<rect x="364" y="325" width="38" height="24" rx="5" fill="#4F46E5"/>
+<text x="383" y="341" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D3</text>
+<rect x="408" y="325" width="38" height="24" rx="5" fill="#E2E8F0"/>
+<text x="427" y="341" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D4</text>
+<rect x="452" y="325" width="38" height="24" rx="5" fill="#E2E8F0"/>
+<text x="471" y="341" text-anchor="middle" fill="#94A3B8" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D5</text>
+<rect x="530" y="325" width="230" height="24" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
+<rect x="530" y="325" width="218.5" height="24" rx="5" fill="#4F46E5" fill-opacity="0.88"/>
+<text x="772" y="342" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">95%</text>
+<text x="826" y="342" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Mathlib FLT/Poly</text>
+<text x="36" y="398" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Imperial FLT Blueprint</text>
+<rect x="276" y="381" width="38" height="24" rx="5" fill="#4338CA"/>
+<text x="295" y="397" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D1</text>
+<rect x="320" y="381" width="38" height="24" rx="5" fill="#4338CA"/>
+<text x="339" y="397" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D2</text>
+<rect x="364" y="381" width="38" height="24" rx="5" fill="#4338CA"/>
+<text x="383" y="397" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D3</text>
+<rect x="408" y="381" width="38" height="24" rx="5" fill="#4338CA"/>
+<text x="427" y="397" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D4</text>
+<rect x="452" y="381" width="38" height="24" rx="5" fill="#4338CA"/>
+<text x="471" y="397" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D5</text>
+<rect x="530" y="381" width="230" height="24" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
+<rect x="530" y="381" width="207.0" height="24" rx="5" fill="#4338CA" fill-opacity="0.88"/>
+<text x="772" y="398" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">90%</text>
+<text x="826" y="398" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">2029 Multi-Year</text>
+<text x="36" y="454" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600">Buium p-Derivations</text>
+<rect x="276" y="437" width="38" height="24" rx="5" fill="#6366F1"/>
+<text x="295" y="453" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D1</text>
+<rect x="320" y="437" width="38" height="24" rx="5" fill="#6366F1"/>
+<text x="339" y="453" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D2</text>
+<rect x="364" y="437" width="38" height="24" rx="5" fill="#6366F1"/>
+<text x="383" y="453" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D3</text>
+<rect x="408" y="437" width="38" height="24" rx="5" fill="#6366F1"/>
+<text x="427" y="453" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D4</text>
+<rect x="452" y="437" width="38" height="24" rx="5" fill="#6366F1"/>
+<text x="471" y="453" text-anchor="middle" fill="#FFFFFF" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">D5</text>
+<rect x="530" y="437" width="230" height="24" rx="5" fill="#F1F5F9" stroke="#CBD5E1"/>
+<rect x="530" y="437" width="179.4" height="24" rx="5" fill="#6366F1" fill-opacity="0.88"/>
+<text x="772" y="454" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="700">78%</text>
+<text x="826" y="454" fill="#475569" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12">Jet Spaces (Prose)</text>
+
+
+<!-- Bottom 5-Pillar Mathlib Chasm Card -->
+<rect x="24" y="496" width="1052" height="114" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
+<text x="44" y="524" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700">The 5-Pillar Mathlib4 Chasm Audited Across 8,762 .olean Modules (Where SVH and Imperial FLT Converge)</text>
+<rect x="44" y="540" width="192" height="52" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+<text x="140" y="562" text-anchor="middle" fill="#991B1B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">1. Tate Algorithm</text>
+<text x="140" y="580" text-anchor="middle" fill="#7F1D1D" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">0 files (Frey cond.)</text>
+<rect x="248" y="540" width="192" height="52" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+<text x="344" y="562" text-anchor="middle" fill="#991B1B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">2. Modularity / Ribet</text>
+<text x="344" y="580" text-anchor="middle" fill="#7F1D1D" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">Imperial FLT 2029</text>
+<rect x="452" y="540" width="192" height="52" rx="8" fill="#ECFDF5" stroke="#6EE7B7"/>
+<text x="548" y="562" text-anchor="middle" fill="#065F46" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">3. Symplectic / III*</text>
+<text x="548" y="580" text-anchor="middle" fill="#047857" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">SVH ProofE First</text>
+<rect x="656" y="540" width="192" height="52" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+<text x="752" y="562" text-anchor="middle" fill="#991B1B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">4. Quad. Chabauty</text>
+<text x="752" y="580" text-anchor="middle" fill="#7F1D1D" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">0 files (X_ns+(13))</text>
+<rect x="860" y="540" width="196" height="52" rx="8" fill="#FEF2F2" stroke="#FCA5A5"/>
+<text x="958" y="562" text-anchor="middle" fill="#991B1B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">5. HGM &amp; Eff. Szpiro</text>
+<text x="958" y="580" text-anchor="middle" fill="#7F1D1D" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5">0 files (Open Z)</text>
+
+</svg>
