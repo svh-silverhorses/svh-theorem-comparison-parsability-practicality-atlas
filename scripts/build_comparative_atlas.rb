@@ -597,7 +597,7 @@ BADGE_OFF = {
   "P1A-SVH" => [ 24,  10],
   "P2A-SVH" => [-28, -14],
   "P1B-SVH" => [ 24,  12],
-  "P2B-SVH" => [  0,  22],
+  "P2B-SVH" => [-26,  14],
   "P4A-SVH" => [ 26,  14],
   "P4B-EXT" => [-32,  -8],
   "P5B-EXT" => [-28,   8],
@@ -690,7 +690,7 @@ fig01_body = <<~BODY
   <rect x="#{gx0}" y="#{gy0}" width="#{gw}" height="#{gh}" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5"/>
   <!-- Upper-Right High-Utility Quadrant Tint -->
   <rect x="#{format('%.1f', map_x(75, gx0, gw))}" y="#{gy0}" width="#{format('%.1f', map_x(100, gx0, gw) - map_x(75, gx0, gw))}" height="#{format('%.1f', map_y(75, gy0, gh) - gy0)}" fill="#ECFDF5" fill-opacity="0.65"/>
-  <text x="#{format('%.1f', map_x(87.5, gx0, gw))}" y="#{format('%.1f', map_y(76.4, gy0, gh))}" text-anchor="middle" fill="#047857" font-family="#{FONT_SANS}" font-size="11" font-weight="700">High-Parsability &amp; High-Practicality Zone</text>
+  <text x="#{format('%.1f', map_x(99.0, gx0, gw))}" y="#{format('%.1f', map_y(76.4, gy0, gh))}" text-anchor="end" fill="#047857" font-family="#{FONT_SANS}" font-size="11" font-weight="700">High-Parsability &amp; High-Practicality Zone</text>
   #{grid_svg}
   #{conn_svg}
   <polyline points="#{pareto_pts}" fill="none" stroke="#059669" stroke-width="2.6" stroke-dasharray="7,4"/>
@@ -710,8 +710,8 @@ fig01_body = <<~BODY
   <circle cx="998" cy="170" r="7" fill="#FFFFFF" stroke="#059669" stroke-width="2.8"/>
   <text x="1012" y="174" fill="#047857" font-family="#{FONT_SANS}" font-size="12" font-weight="600">2D Pareto</text>
 
-  <text x="764" y="200" fill="#047857" font-family="#{FONT_MONO}" font-size="11" font-weight="700">2D (P,R) Leaders: 5A SVH (94.2, 94.2) &amp; 4B Ext (72.5, 95.5)</text>
-  <text x="764" y="220" fill="#334155" font-family="#{FONT_MONO}" font-size="11">3D (P,R,T) Set: 3 SVH (1A, 4B, 5A) + 2 Ext (4B, 5A)</text>
+  <text x="764" y="200" fill="#047857" font-family="#{FONT_MONO}" font-size="9.8" font-weight="700">2D Pareto: 5A SVH (94.2,94.2) &amp; 4B Ext (72.5,95.5)</text>
+  <text x="764" y="220" fill="#334155" font-family="#{FONT_MONO}" font-size="10.2">3D Pareto: 3 SVH (1A, 4B, 5A) + 2 Ext (4B, 5A)</text>
   <text x="764" y="240" fill="#64748B" font-family="#{FONT_SANS}" font-size="11">Bubble radius scales with T (6px at T=57 to 11px at T=98)</text>
 
   <line x1="762" y1="254" x2="1102" y2="254" stroke="#CBD5E1"/>
@@ -889,7 +889,7 @@ fig04_body = <<~BODY
   <!-- Bottom Two-Panel Analytic Bridge Contrast -->
   <rect x="24" y="444" width="516" height="162" rx="12" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.5"/>
   <text x="44" y="472" fill="#0E7490" font-family="#{FONT_SANS}" font-size="15" font-weight="700">SVH Exact Zero-O(.) Proof-Collision Inversion (ProofD)</text>
-  <text x="44" y="498" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12">log10(C0) &lt;= (6 - S_max(6+eta)) log10(M_floor) - log10(64/27 * 4^eta)</text>
+  <text x="44" y="498" fill="#0F172A" font-family="#{FONT_MONO}" font-size="10.8">log10(C0) &lt;= (6 - S_max(6+eta)) log10(M_floor) - log10(64/27 * 4^eta)</text>
   <text x="44" y="524" fill="#334155" font-family="#{FONT_SANS}" font-size="12.5">Strength: Exact 2^12 cancellation; Lean integer-power certified;</text>
   <text x="44" y="544" fill="#334155" font-family="#{FONT_SANS}" font-size="12.5">converts hardware floors directly into explicit Szpiro targets C0.</text>
   <text x="44" y="568" fill="#B45309" font-family="#{FONT_SANS}" font-size="12.5" font-weight="600">Honest Limit: Conditional bridge -- needs external c_4^3 &lt;= C0 N^8.</text>

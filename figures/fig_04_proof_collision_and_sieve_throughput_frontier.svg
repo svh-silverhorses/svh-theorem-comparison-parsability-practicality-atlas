@@ -66,7 +66,7 @@
 <!-- Bottom Two-Panel Analytic Bridge Contrast -->
 <rect x="24" y="444" width="516" height="162" rx="12" fill="#ECFEFF" stroke="#0891B2" stroke-width="1.5"/>
 <text x="44" y="472" fill="#0E7490" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700">SVH Exact Zero-O(.) Proof-Collision Inversion (ProofD)</text>
-<text x="44" y="498" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12">log10(C0) &lt;= (6 - S_max(6+eta)) log10(M_floor) - log10(64/27 * 4^eta)</text>
+<text x="44" y="498" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8">log10(C0) &lt;= (6 - S_max(6+eta)) log10(M_floor) - log10(64/27 * 4^eta)</text>
 <text x="44" y="524" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">Strength: Exact 2^12 cancellation; Lean integer-power certified;</text>
 <text x="44" y="544" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">converts hardware floors directly into explicit Szpiro targets C0.</text>
 <text x="44" y="568" fill="#B45309" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Honest Limit: Conditional bridge -- needs external c_4^3 &lt;= C0 N^8.</text>
