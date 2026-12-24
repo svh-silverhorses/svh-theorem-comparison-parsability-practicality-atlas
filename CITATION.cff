@@ -7,7 +7,7 @@ authors:
     given-names: Jonathan
     affiliation: "Independent Researcher, SVH — Silver Horses"
 version: "2026.12.23.1"
-doi: "10.5281/zenodo.25586298"
+doi: "10.5281/zenodo.25589549"
 date-released: "2026-12-23"
 license: MIT
 repository-code: "https://github.com/svh-silverhorses/svh-theorem-comparison-parsability-practicality-atlas"
@@ -41,7 +41,7 @@ references:
     authors:
       - family-names: Pyles
         given-names: Jonathan
-    doi: "10.5281/zenodo.25586302"
+    doi: "10.5281/zenodo.25589062"
     year: 2026
   - type: software
     title: "The SVH Beal Conjecture Program (Foundations Edition)"
