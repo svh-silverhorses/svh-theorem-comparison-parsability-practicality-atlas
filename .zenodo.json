@@ -1,9 +1,9 @@
 {
-  "title": "SVH Comparative Theorem Atlas: Parsability, Practicality & Overall Usefulness Across 20 Frameworks",
-  "description": "Reproducible open-formula comparative benchmark atlas contrasting all major SVH theorem clusters against 10 closest-oriented external research groups and landmark frameworks (20 frameworks total across 5 domains plus grand synthesis), measuring Parsability (P), Practicality (R), Theoretical Scope & Depth (T), Pareto frontiers, and joint complementarity uplift via zero-dependency Ruby scoring scripts, verified CSV datasets, and high-contrast SVG figures.",
+  "title": "SVH Comparative Theorem Benchmark Atlas: Parsability, Practicality & Overall Usefulness Across 20 Frameworks",
+  "description": "Reproducible open-formula comparative benchmark atlas contrasting all major SVH theorem clusters against 10 closest-oriented external research groups and landmark frameworks (20 frameworks total across 5 domains plus grand synthesis, organized under theorem-benchmark-comparisons/), measuring Parsability (P), Practicality (R), Theoretical Scope & Depth (T), Pareto frontiers, and joint complementarity uplift via zero-dependency Ruby scoring scripts, verified CSV datasets, and 8 high-contrast publication-typography SVG figures.",
   "upload_type": "software",
   "license": "MIT",
-  "version": "2026.12.23",
+  "version": "2026.12.23.1",
   "publication_date": "2026-12-23",
   "creators": [
     {
@@ -25,15 +25,21 @@
   ],
   "related_identifiers": [
     {
-      "identifier": "10.5281/zenodo.25140123",
+      "identifier": "10.5281/zenodo.25588205",
+      "relation": "isCompiledBy",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25586302",
       "relation": "isSupplementTo",
       "scheme": "doi",
       "resource_type": "software"
     },
     {
-      "identifier": "https://github.com/svh-silverhorses/svh-beal-hypergeometric-synthesis",
-      "relation": "isCompiledBy",
-      "scheme": "url",
+      "identifier": "10.5281/zenodo.25140123",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
       "resource_type": "software"
     }
   ],

@@ -1,12 +1,12 @@
 cff-version: 1.2.0
-title: "SVH Comparative Theorem Atlas: Parsability, Practicality & Overall Usefulness vs. Closest Research Groups"
+title: "SVH Comparative Theorem Benchmark Atlas: Parsability, Practicality & Overall Usefulness vs. Closest Research Groups"
 message: "If you use the open scoring equations, 20-framework comparative benchmark ledger, or Pareto frontier analysis in this repository, please cite it using the metadata below."
 type: software
 authors:
   - family-names: Pyles
     given-names: Jonathan
     affiliation: "Independent Researcher, SVH — Silver Horses"
-version: "2026.12.23"
+version: "2026.12.23.1"
 doi: "10.5281/zenodo.25586298"
 date-released: "2026-12-23"
 license: MIT
@@ -14,10 +14,11 @@ repository-code: "https://github.com/svh-silverhorses/svh-theorem-comparison-par
 url: "https://github.com/svh-silverhorses/svh-theorem-comparison-parsability-practicality-atlas"
 abstract: >-
   Open-formula comparative benchmark atlas evaluating 20 mathematical and computational
-  frameworks (10 exact head-to-head pairs across 5 domains plus a grand synthesis) across
-  Parsability (P), Practicality (R), Theoretical Scope & Depth (T), and geometric Nash
-  utility across four reader personas, with reproducible Ruby scoring code, CSV ledgers,
-  and bold editorial SVG visualizations.
+  frameworks (10 exact head-to-head pairs across 5 domains plus a grand synthesis,
+  organized under theorem-benchmark-comparisons/) across Parsability (P), Practicality
+  (R), Theoretical Scope & Depth (T), and geometric Nash utility across four reader
+  personas, with reproducible Ruby scoring code, CSV ledgers, and 8 publication-typography
+  editorial SVG visualizations.
 keywords:
   - Comparative Mathematics Benchmark
   - Parsability Index
@@ -28,6 +29,20 @@ keywords:
   - Hypergeometric Motives
   - Argand Clocks
 references:
+  - type: software
+    title: "SVH Beal Conjecture Program: Unified Hypergeometric & Mathlib4 Synthesis (v2026.12.23.1)"
+    authors:
+      - family-names: Pyles
+        given-names: Jonathan
+    doi: "10.5281/zenodo.25588205"
+    year: 2026
+  - type: software
+    title: "SVH Unified Textbook & Research Paper: Rational Argand Clocks on Phi (4,444-Clock Atlas)"
+    authors:
+      - family-names: Pyles
+        given-names: Jonathan
+    doi: "10.5281/zenodo.25586302"
+    year: 2026
   - type: software
     title: "The SVH Beal Conjecture Program (Foundations Edition)"
     authors:
