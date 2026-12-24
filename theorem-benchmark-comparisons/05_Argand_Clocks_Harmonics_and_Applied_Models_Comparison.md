@@ -1,4 +1,4 @@
-# Analysis 05 — Argand Clocks, Harmonics & Applied Operations / Optical Models
+# Theorem Benchmark 05 — Argand Clocks, Harmonics & Applied Operations / Optical Models
 
 > **Navigation:** [← Domain 4](04_Hypergeometric_Motives_and_Rational_Series_Comparison.md) &nbsp;|&nbsp; [Repository Home](../README.md) &nbsp;|&nbsp; [Methodology Guide](../GUIDE_Methodology_and_Scoring_Derivations.md) &nbsp;|&nbsp; **Domain 5** &nbsp;|&nbsp; [Domain 6 Synthesis →](06_Overall_Usefulness_Pareto_Frontier_and_Synthesis.md)
 

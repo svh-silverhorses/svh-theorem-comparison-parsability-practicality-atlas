@@ -1,4 +1,4 @@
-# Analysis 03 — Proof-Collision Inversion, Effective `abc` & High-Throughput CRT Sieves
+# Theorem Benchmark 03 — Proof-Collision Inversion, Effective `abc` & High-Throughput CRT Sieves
 
 > **Navigation:** [← Domain 2](02_Frey_Symplectic_and_Modular_Twist_Comparison.md) &nbsp;|&nbsp; [Repository Home](../README.md) &nbsp;|&nbsp; [Methodology Guide](../GUIDE_Methodology_and_Scoring_Derivations.md) &nbsp;|&nbsp; **Domain 3** &nbsp;|&nbsp; [Domain 4 →](04_Hypergeometric_Motives_and_Rational_Series_Comparison.md)
 

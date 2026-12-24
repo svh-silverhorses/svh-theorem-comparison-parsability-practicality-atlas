@@ -1,4 +1,4 @@
-# Analysis 02 — Frey Curves, Symplectic Kills & Modular Curve Closures
+# Theorem Benchmark 02 — Frey Curves, Symplectic Kills & Modular Curve Closures
 
 > **Navigation:** [← Domain 1](01_Polynomial_Beal_and_Formal_Verification_Comparison.md) &nbsp;|&nbsp; [Repository Home](../README.md) &nbsp;|&nbsp; [Methodology Guide](../GUIDE_Methodology_and_Scoring_Derivations.md) &nbsp;|&nbsp; **Domain 2** &nbsp;|&nbsp; [Domain 3 →](03_Proof_Collision_Szpiro_and_CRT_Sieve_Comparison.md)
 

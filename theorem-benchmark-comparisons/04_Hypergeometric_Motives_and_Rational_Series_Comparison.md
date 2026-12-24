@@ -1,4 +1,4 @@
-# Analysis 04 — Hypergeometric Motives & Rational-to-Hypergeometric Series
+# Theorem Benchmark 04 — Hypergeometric Motives & Rational-to-Hypergeometric Series
 
 > **Navigation:** [← Domain 3](03_Proof_Collision_Szpiro_and_CRT_Sieve_Comparison.md) &nbsp;|&nbsp; [Repository Home](../README.md) &nbsp;|&nbsp; [Methodology Guide](../GUIDE_Methodology_and_Scoring_Derivations.md) &nbsp;|&nbsp; **Domain 4** &nbsp;|&nbsp; [Domain 5 →](05_Argand_Clocks_Harmonics_and_Applied_Models_Comparison.md)
 

@@ -1,4 +1,4 @@
-# Analysis 06 — Overall Usefulness, Pareto Frontier & Complementarity Synthesis
+# Theorem Benchmark 06 — Overall Usefulness, Pareto Frontier & Complementarity Synthesis
 
 > **Navigation:** [← Domain 5](05_Argand_Clocks_Harmonics_and_Applied_Models_Comparison.md) &nbsp;|&nbsp; [Repository Home](../README.md) &nbsp;|&nbsp; [Methodology Guide](../GUIDE_Methodology_and_Scoring_Derivations.md) &nbsp;|&nbsp; **Domain 6 Synthesis**
 

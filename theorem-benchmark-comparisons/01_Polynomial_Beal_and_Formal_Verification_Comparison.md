@@ -1,4 +1,4 @@
-# Analysis 01 — Polynomial Beal, Integer Wronskian Walls & Lean 4 Formal Verification
+# Theorem Benchmark 01 — Polynomial Beal, Integer Wronskian Walls & Lean 4 Formal Verification
 
 > **Navigation:** [Repository Home](../README.md) &nbsp;|&nbsp; [Methodology Guide](../GUIDE_Methodology_and_Scoring_Derivations.md) &nbsp;|&nbsp; **Domain 1** &nbsp;|&nbsp; [Domain 2 →](02_Frey_Symplectic_and_Modular_Twist_Comparison.md)
 
