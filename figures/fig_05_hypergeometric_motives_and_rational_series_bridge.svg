@@ -53,14 +53,14 @@
 <!-- Left Panel: Pair 4A -->
 <rect x="24" y="112" width="516" height="494" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" filter="url(#cardShadow)"/>
 <rect x="24" y="112" width="516" height="38" rx="10" fill="#0369A1"/>
-<text x="42" y="137" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800">Pair 4A: Zero-Wall Hypergeometric Motives (gamma in Z)</text>
+<text x="42" y="137" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="800">Pair 4A: Zero-Wall Hypergeometric Motives (γ ∈ ℤ)</text>
 <text x="42" y="169" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700">Trace coverage modulo p (lower % = stronger Kraus elimination power)</text>
 
 <!-- Bold Traffic-Light Trace Sparsity Bars -->
 <text x="42" y="200" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">SVH Rank-3 (3,4,13) q=37 (Pigeonhole)</text>
 <rect x="42" y="209" width="464" height="26" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
 <rect x="42" y="209" width="96" height="26" rx="6" fill="#059669" stroke="#064E3B" stroke-width="1.6"/>
-<text x="148" y="227" fill="#047857" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">&lt;= 35/169 (20.7%)</text>
+<text x="148" y="227" fill="#047857" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="800">≤ 35/169 (20.7%)</text>
 
 <text x="42" y="260" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">SVH Rank-3 (3,4,13) q=157 (Measured)</text>
 <rect x="42" y="269" width="464" height="26" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
@@ -80,7 +80,7 @@
 <rect x="42" y="432" width="480" height="156" rx="9" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.8"/>
 <text x="58" y="456" fill="#0369A1" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="800">SVH vs. BCM (2015) / RRV-LMFDB / PVT (2025)</text>
 <text x="58" y="478" fill="#1E293B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">SVH: 77 zero-wall candidates, Rank-3 (3,4,p) and Rank-4</text>
-<text x="58" y="496" fill="#1E293B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">(3,5,p) Eisenstein motives (gamma = 0), Lean-checked.</text>
+<text x="58" y="496" fill="#1E293B" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">(3,5,p) Eisenstein motives (γ = 0), Lean-checked.</text>
 <text x="58" y="520" fill="#C2410C" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">External: BCM Gauss sums + LMFDB HGM atlas +</text>
 <text x="58" y="538" fill="#C2410C" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="600">PVT (arXiv:2512.17845) conditional (5,p,3) machinery.</text>
 <text x="58" y="562" fill="#0369A1" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.2" font-weight="800">4A SVH: P = 65.9  |  R = 79.5  |  T = 65.5</text>

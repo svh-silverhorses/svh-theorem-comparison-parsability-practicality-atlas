@@ -536,11 +536,11 @@ fig00_body = <<~BODY
   <rect x="24" y="114" width="526" height="214" rx="12" fill="#F0F9FF" stroke="#0369A1" stroke-width="2.5" filter="url(#cardShadow)"/>
   <rect x="24" y="114" width="10" height="214" rx="4" fill="#0284C7"/>
   <text x="48" y="144" fill="#0C4A6E" font-family="#{FONT_SANS}" font-size="16.5" font-weight="800">1. Parsability Index P (0 to 100)</text>
-  <text x="48" y="168" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="700">P = 100 * (0.30 p1 + 0.20 p2 + 0.25 p3 + 0.25 p4)</text>
-  <text x="48" y="194" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">p1 Prerequisite Stack: (6 - D_prereq) / 5  (D1 HS to D5 Frontier)</text>
-  <text x="48" y="216" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">p2 Structural Compactness: 1 / (1 + 0.65 ln(1 + L_eff / 25))</text>
-  <text x="48" y="238" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">p3 Verification Clarity: Lean 4 kernel (1.00) vs GRH/preprint (0.50)</text>
-  <text x="48" y="260" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">p4 Constructive Trace: Explicit worked recipe vs ineffective bound</text>
+  <text x="48" y="168" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="700">P = 100 · (0.30 p₁ + 0.20 p₂ + 0.25 p₃ + 0.25 p₄)</text>
+  <text x="48" y="194" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">p₁ Prerequisite Stack: (6 − D_prereq) / 5  (D1 HS to D5 Frontier)</text>
+  <text x="48" y="216" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">p₂ Structural Compactness: 1 / (1 + 0.65 ln(1 + L_eff / 25))</text>
+  <text x="48" y="238" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">p₃ Verification Clarity: Lean 4 kernel (1.00) vs GRH/preprint (0.50)</text>
+  <text x="48" y="260" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">p₄ Constructive Trace: Explicit worked recipe vs ineffective bound</text>
   <rect x="46" y="276" width="486" height="38" rx="8" fill="#0369A1"/>
   <text x="289" y="300" text-anchor="middle" fill="#FFFFFF" font-family="#{FONT_MONO}" font-size="13" font-weight="800">10-Pair Mean: SVH #{format('%.1f', svh_p)}  vs  External #{format('%.1f', ext_p)}  (SVH +#{format('%.1f', svh_p - ext_p)})</text>
 
@@ -548,11 +548,11 @@ fig00_body = <<~BODY
   <rect x="570" y="114" width="526" height="214" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2.5" filter="url(#cardShadow)"/>
   <rect x="570" y="114" width="10" height="214" rx="4" fill="#EA580C"/>
   <text x="594" y="144" fill="#7C2D12" font-family="#{FONT_SANS}" font-size="16.5" font-weight="800">2. Practicality Index R (0 to 100)</text>
-  <text x="594" y="168" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="700">R = 100 * (0.25 r1 + 0.25 r2 + 0.25 r3 + 0.25 r4)</text>
-  <text x="594" y="194" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">r1 Explicit Constants: Zero-O(.) exact bounds vs asymptotic</text>
-  <text x="594" y="216" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">r2 Execution Speed: O(1) SIMD / closed form vs deg-36 fields</text>
-  <text x="594" y="238" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">r3 Deployable Tooling: Open code, CSVs, Lean CI, 3D Studio, CAS</text>
-  <text x="594" y="260" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">r4 Cross-Domain Transfer: OR, optics, teaching, infinite families</text>
+  <text x="594" y="168" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="700">R = 100 · (0.25 r₁ + 0.25 r₂ + 0.25 r₃ + 0.25 r₄)</text>
+  <text x="594" y="194" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">r₁ Explicit Constants: Zero-O(·) exact bounds vs asymptotic</text>
+  <text x="594" y="216" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">r₂ Execution Speed: O(1) SIMD / closed form vs deg-36 fields</text>
+  <text x="594" y="238" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">r₃ Deployable Tooling: Open code, CSVs, Lean CI, 3D Studio, CAS</text>
+  <text x="594" y="260" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">r₄ Cross-Domain Transfer: OR, optics, teaching, infinite families</text>
   <rect x="592" y="276" width="486" height="38" rx="8" fill="#C2410C"/>
   <text x="835" y="300" text-anchor="middle" fill="#FFFFFF" font-family="#{FONT_MONO}" font-size="13" font-weight="800">10-Pair Mean: SVH #{format('%.1f', svh_r)}  vs  External #{format('%.1f', ext_r)}  (SVH +#{format('%.1f', svh_r - ext_r)})</text>
 
@@ -560,11 +560,11 @@ fig00_body = <<~BODY
   <rect x="24" y="346" width="526" height="214" rx="12" fill="#FFFBEB" stroke="#B45309" stroke-width="2.5" filter="url(#cardShadow)"/>
   <rect x="24" y="346" width="10" height="214" rx="4" fill="#D97706"/>
   <text x="48" y="376" fill="#78350F" font-family="#{FONT_SANS}" font-size="16.5" font-weight="800">3. Theoretical Scope &amp; Depth T (0 to 100)</text>
-  <text x="48" y="400" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="700">T = 100 * (0.30 t1 + 0.25 t2 + 0.20 t3 + 0.25 t4)</text>
-  <text x="48" y="426" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">t1 Unconditional Closure: Full Z proof vs conditional bridge</text>
-  <text x="48" y="448" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">t2 Mathematical Generality: Broad universal theory vs targeted slice</text>
-  <text x="48" y="470" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">t3 Peer-Reviewed Validation: Annals / Invent. / Nobel-tier classics</text>
-  <text x="48" y="492" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">t4 Open Bottleneck Impact: Closes long-standing research walls</text>
+  <text x="48" y="400" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="700">T = 100 · (0.30 t₁ + 0.25 t₂ + 0.20 t₃ + 0.25 t₄)</text>
+  <text x="48" y="426" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">t₁ Unconditional Closure: Full ℤ proof vs conditional bridge</text>
+  <text x="48" y="448" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">t₂ Mathematical Generality: Broad universal theory vs targeted slice</text>
+  <text x="48" y="470" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">t₃ Peer-Reviewed Validation: Annals / Invent. / Nobel-tier classics</text>
+  <text x="48" y="492" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="500">t₄ Open Bottleneck Impact: Closes long-standing research walls</text>
   <rect x="46" y="508" width="486" height="38" rx="8" fill="#B45309"/>
   <text x="289" y="532" text-anchor="middle" fill="#FFFFFF" font-family="#{FONT_MONO}" font-size="13" font-weight="800">10-Pair Mean: External #{format('%.1f', ext_t)}  vs  SVH #{format('%.1f', svh_t)}  (Ext +#{format('%.1f', ext_t - svh_t)})</text>
 
@@ -572,7 +572,7 @@ fig00_body = <<~BODY
   <rect x="570" y="346" width="526" height="214" rx="12" fill="#ECFDF5" stroke="#047857" stroke-width="2.5" filter="url(#cardShadow)"/>
   <rect x="570" y="346" width="10" height="214" rx="4" fill="#059669"/>
   <text x="594" y="376" fill="#064E3B" font-family="#{FONT_SANS}" font-size="16.5" font-weight="800">4. Overall Usefulness U(w) &amp; Joint Verdict</text>
-  <text x="594" y="400" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="700">U_geo(w) = P^wP * R^wR * T^wT  &lt;=  U_lin(w)   (AM-GM)</text>
+  <text x="594" y="400" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="700">U<tspan dy="3" font-size="9">geo</tspan><tspan dy="-3">(w) = P</tspan><tspan dy="-4" font-size="9">wP</tspan><tspan dy="4"> · R</tspan><tspan dy="-4" font-size="9">wR</tspan><tspan dy="4"> · T</tspan><tspan dy="-4" font-size="9">wT</tspan><tspan dy="4"> ≤ U</tspan><tspan dy="3" font-size="9">lin</tspan><tspan dy="-3">(w)  (AM–GM)</tspan></text>
   <text x="594" y="426" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="600">Educator (55/30/15):   SVH leads (#{format('%.1f', mean(SVH_ENTRIES, :u_edu_geo))} vs #{format('%.1f', mean(EXT_ENTRIES, :u_edu_geo))})</text>
   <text x="594" y="448" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="600">Engineer (25/55/20):   SVH leads (#{format('%.1f', mean(SVH_ENTRIES, :u_eng_geo))} vs #{format('%.1f', mean(EXT_ENTRIES, :u_eng_geo))})</text>
   <text x="594" y="470" fill="#1E293B" font-family="#{FONT_SANS}" font-size="13" font-weight="600">Researcher (15/25/60): External leads (#{format('%.1f', mean(EXT_ENTRIES, :u_res_geo))} vs #{format('%.1f', mean(SVH_ENTRIES, :u_res_geo))})</text>
@@ -716,7 +716,7 @@ PAIR_NAMES = [
   ["3A", "Proof-Collision Inv.",   "Pasten (2024) abc"],
   ["3B", "Gen-8 3.90T/s NEON",     "Norvig / ABC@Home"],
   ["4A", "Zero-Wall HGM (77)",     "BCM / LMFDB / PVT"],
-  ["4B", "Ch03 Rational->pFq",     "PWZ (A=B) & DLMF"],
+  ["4B", "Ch03 Rational → pFq",     "PWZ (A=B) & DLMF"],
   ["5A", "Argand 4,444 + 3D",      "Needham Visual CA"],
   ["5B", "Newsvendor / 360-F",     "AHM / Simpson / HZ"]
 ].freeze
@@ -777,7 +777,7 @@ write_svg("fig_01_parsability_vs_practicality_pareto_frontier.svg", 1140, 632, "
 d1_rows = [
   ["SVH Poly Beal (ProofF)",       2, 100, "20 LOC Lean 4",      "#0284C7", "#0C4A6E"],
   ["SVH 65/65 Kernel Suite",       3, 100, "1,314 LOC Lean 4",   "#0369A1", "#0C4A6E"],
-  ["SVH Wronskian Wall (Mon III)", 2,  85, "Reyssat 10^155.5",   "#0EA5E9", "#0369A1"],
+  ["SVH Wronskian Wall (Mon III)", 2,  85, "Reyssat 10¹⁵⁵·⁵",   "#0EA5E9", "#0369A1"],
   ["Mason-Stothers + Mathlib4",    3,  95, "Mathlib FLT/Poly",   "#EA580C", "#7C2D12"],
   ["Imperial FLT Blueprint",       5,  90, "2029 Multi-Year",    "#DC2626", "#7F1D1D"],
   ["Buium p-Derivations",          5,  78, "Jet Spaces (Prose)", "#C2410C", "#7C2D12"]
@@ -829,11 +829,11 @@ fig02_body = <<~BODY
 
   <rect x="656" y="536" width="192" height="56" rx="8" fill="#DC2626"/>
   <text x="752" y="559" text-anchor="middle" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">4. Quad. Chabauty</text>
-  <text x="752" y="579" text-anchor="middle" fill="#FEE2E2" font-family="#{FONT_MONO}" font-size="10.8" font-weight="700">0 files (X_ns+(13))</text>
+  <text x="752" y="579" text-anchor="middle" fill="#FEE2E2" font-family="#{FONT_MONO}" font-size="10.8" font-weight="700">0 files (X<tspan dy="2" font-size="8">ns</tspan><tspan dy="-5" font-size="8">+</tspan><tspan dy="3">(13))</tspan></text>
 
   <rect x="860" y="536" width="196" height="56" rx="8" fill="#DC2626"/>
   <text x="958" y="559" text-anchor="middle" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">5. HGM &amp; Eff. Szpiro</text>
-  <text x="958" y="579" text-anchor="middle" fill="#FEE2E2" font-family="#{FONT_MONO}" font-size="10.8" font-weight="700">0 files (Open Z)</text>
+  <text x="958" y="579" text-anchor="middle" fill="#FEE2E2" font-family="#{FONT_MONO}" font-size="10.8" font-weight="700">0 files (Open ℤ)</text>
 BODY
 write_svg("fig_02_prerequisite_stack_and_formalization_depth.svg", 1100, 632, "Domain 1 Prerequisite Stack Depth vs Formal Verification Transparency", fig02_body)
 
@@ -845,83 +845,83 @@ fig03_body = <<~BODY
   <rect x="24" y="112" width="520" height="492" rx="12" fill="#F0F9FF" stroke="#0369A1" stroke-width="2.5" filter="url(#cardShadow)"/>
   <rect x="24" y="112" width="520" height="40" rx="10" fill="#0369A1"/>
   <text x="44" y="138" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="15.5" font-weight="800">SVH Approach A03 + ProofB/E/F (Lean 4 Verified)</text>
-  <text x="44" y="172" fill="#0C4A6E" font-family="#{FONT_SANS}" font-size="12.5" font-weight="700">6 surviving non-CM twists at level 864 for A^3 + B^4 = C^p</text>
+  <text x="44" y="172" fill="#0C4A6E" font-family="#{FONT_SANS}" font-size="12.5" font-weight="700">6 surviving non-CM twists at level 864 for A³ + B⁴ = Cᵖ</text>
 
   <!-- 3 Bold Crimson Killed Cards -->
   <rect x="42" y="186" width="484" height="58" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.0"/>
   <rect x="42" y="186" width="84" height="58" rx="6" fill="#DC2626"/>
   <text x="84" y="220" text-anchor="middle" fill="#FFFFFF" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">KILLED</text>
-  <text x="138" y="209" fill="#991B1B" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">864a1^(-3) [Global Symplectic]</text>
-  <text x="138" y="230" fill="#1E293B" font-family="#{FONT_SANS}" font-size="11.5" font-weight="600">sigma_2 = -1 ≠ +1 = sigma_3 (ALL p ≡ 11,13 mod 24)</text>
+  <text x="138" y="209" fill="#991B1B" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">864a1<tspan dy="-4" font-size="9">(−3)</tspan><tspan dy="4"> [Global Symplectic]</tspan></text>
+  <text x="138" y="230" fill="#1E293B" font-family="#{FONT_SANS}" font-size="11.5" font-weight="600">σ₂ = −1 ≠ +1 = σ₃ (ALL p ≡ 11, 13 mod 24)</text>
 
   <rect x="42" y="254" width="484" height="58" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.0"/>
   <rect x="42" y="254" width="84" height="58" rx="6" fill="#DC2626"/>
   <text x="84" y="288" text-anchor="middle" fill="#FFFFFF" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">KILLED</text>
-  <text x="138" y="277" fill="#991B1B" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">864c1^(+1) [4-Twist w_2 Vector]</text>
-  <text x="138" y="298" fill="#1E293B" font-family="#{FONT_SANS}" font-size="11.5" font-weight="600">Beal {(-1,-1,-1,-1),(+1,+1,-1,-1)} ≠ (+1,-1,+1,+1)</text>
+  <text x="138" y="277" fill="#991B1B" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">864c1<tspan dy="-4" font-size="9">(+1)</tspan><tspan dy="4"> [4-Twist w₂ Vector]</tspan></text>
+  <text x="138" y="298" fill="#1E293B" font-family="#{FONT_SANS}" font-size="11.5" font-weight="600">Beal {(−1,−1,−1,−1),(+1,+1,−1,−1)} ≠ (+1,−1,+1,+1)</text>
 
   <rect x="42" y="322" width="484" height="58" rx="8" fill="#FFFFFF" stroke="#DC2626" stroke-width="2.0"/>
   <rect x="42" y="322" width="84" height="58" rx="6" fill="#DC2626"/>
   <text x="84" y="356" text-anchor="middle" fill="#FFFFFF" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">KILLED</text>
-  <text x="138" y="345" fill="#991B1B" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">864b1^(+2) [Halberstadt III*]</text>
-  <text x="138" y="366" fill="#1E293B" font-family="#{FONT_SANS}" font-size="11.5" font-weight="600">u_4 ≡ 1 (mod 4), u_6 ≡ 3 (mod 8) forces w_2 = -1 ≠ +1</text>
+  <text x="138" y="345" fill="#991B1B" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">864b1<tspan dy="-4" font-size="9">(+2)</tspan><tspan dy="4"> [Halberstadt III*]</tspan></text>
+  <text x="138" y="366" fill="#1E293B" font-family="#{FONT_SANS}" font-size="11.5" font-weight="600">u₄ ≡ 1 (mod 4), u₆ ≡ 3 (mod 8) forces w₂ = −1 ≠ +1</text>
 
   <!-- 3 Open Amber Card -->
   <rect x="42" y="392" width="484" height="82" rx="8" fill="#FFFBEB" stroke="#D97706" stroke-width="2.2"/>
   <rect x="42" y="392" width="484" height="24" rx="6" fill="#D97706"/>
   <text x="56" y="409" fill="#FFFFFF" font-family="#{FONT_MONO}" font-size="12" font-weight="800">3 OPEN TWISTS REMAINING (UNCONDITIONALLY LOCKED)</text>
-  <text x="56" y="438" fill="#78350F" font-family="#{FONT_SANS}" font-size="12" font-weight="700">864a1^(+2) [2|B, A ≡ 3 mod 4]  |  864b1^(-6) [A ≡ 6 mod 24]</text>
-  <text x="56" y="460" fill="#78350F" font-family="#{FONT_SANS}" font-size="12" font-weight="700">864c1^(+2) [A ≡ 18 mod 24]  +  Window 2 Lock: C ≡ 9 (mod 16)</text>
+  <text x="56" y="438" fill="#78350F" font-family="#{FONT_SANS}" font-size="12" font-weight="700">864a1<tspan dy="-4" font-size="9">(+2)</tspan><tspan dy="4"> [2|B, A ≡ 3 mod 4]  |  864b1</tspan><tspan dy="-4" font-size="9">(−6)</tspan><tspan dy="4"> [A ≡ 6 mod 24]</tspan></text>
+  <text x="56" y="460" fill="#78350F" font-family="#{FONT_SANS}" font-size="12" font-weight="700">864c1<tspan dy="-4" font-size="9">(+2)</tspan><tspan dy="4"> [A ≡ 18 mod 24]  +  Window 2 Lock: C ≡ 9 (mod 16)</tspan></text>
 
   <!-- Bonus A03 Good-at-2 & Z0(11) -->
   <rect x="42" y="486" width="484" height="104" rx="8" fill="#FFFFFF" stroke="#0284C7" stroke-width="2.0"/>
   <text x="58" y="510" fill="#0369A1" font-family="#{FONT_SANS}" font-size="13" font-weight="800">Additional Lean-Verified Structural Reductions</text>
-  <text x="58" y="532" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">4|A Good-at-2 Model: y^2 + y = x^3 + 3kx + m(m+1), odd Delta</text>
-  <text x="58" y="552" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">ProofB: Z_0(11) -&gt; 11a1 x E_396 (no affine Q-pts given rank 0)</text>
+  <text x="58" y="532" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">4|A Good-at-2 Model: y² + y = x³ + 3kx + m(m+1), odd Δ</text>
+  <text x="58" y="552" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">ProofB: Z₀(11) → 11a1 × E₃₉₆ (no affine ℚ-pts given rank 0)</text>
   <text x="58" y="574" fill="#0369A1" font-family="#{FONT_MONO}" font-size="11.5" font-weight="800">A03: #{prt_str('P2A-SVH')}  (Lean 4 Verified)</text>
 
   <!-- Right Column: External Landmark Peers (Fiery Vermilion Frame) -->
   <rect x="560" y="112" width="516" height="492" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2.5" filter="url(#cardShadow)"/>
   <rect x="560" y="112" width="516" height="40" rx="10" fill="#C2410C"/>
-  <text x="580" y="138" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="15.5" font-weight="800">Closest External Peers (Deeper Z Closure, Higher Stack)</text>
+  <text x="580" y="138" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="15.5" font-weight="800">Closest External Peers (Deeper ℤ Closure, Higher Stack)</text>
   <text x="580" y="172" fill="#7C2D12" font-family="#{FONT_SANS}" font-size="12.5" font-weight="700">Closing full Diophantine equations via Selmer &amp; Quadratic Chabauty</text>
 
   <rect x="578" y="186" width="480" height="92" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.0"/>
   <rect x="578" y="186" width="8" height="92" rx="3" fill="#EA580C"/>
-  <text x="598" y="210" fill="#7C2D12" font-family="#{FONT_SANS}" font-size="13.5" font-weight="800">Freitas-Naskrecki-Stoll (Compos. Math. 2020)</text>
-  <text x="598" y="232" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">Closes x^2 + y^3 = z^11 completely via Selmer-group Chabauty</text>
+  <text x="598" y="210" fill="#7C2D12" font-family="#{FONT_SANS}" font-size="13.5" font-weight="800">Freitas–Naskręcki–Stoll (Compos. Math. 2020)</text>
+  <text x="598" y="232" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">Closes x² + y³ = z¹¹ completely via Selmer-group Chabauty</text>
   <text x="598" y="250" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">Tradeoff: Conditional on GRH across 5 degree-36 number fields</text>
   <text x="598" y="269" fill="#C2410C" font-family="#{FONT_MONO}" font-size="11.2" font-weight="800">#{prt_str('P2A-EXT')}  (Peer-Reviewed)</text>
 
   <rect x="578" y="288" width="480" height="92" rx="8" fill="#FFFFFF" stroke="#EA580C" stroke-width="2.0"/>
   <rect x="578" y="288" width="8" height="92" rx="3" fill="#DC2626"/>
   <text x="598" y="312" fill="#991B1B" font-family="#{FONT_SANS}" font-size="13.5" font-weight="800">BDMTV (Annals of Mathematics 2019)</text>
-  <text x="598" y="334" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">Unconditionally seals X_s+(13) ≅ X_ns+(13) ('Cursed Curve')</text>
-  <text x="598" y="352" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">Exactly 7 Q-points (1 cusp + 6 CM) — powers (3, 4, 13) frontier</text>
+  <text x="598" y="334" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">Unconditionally seals X<tspan dy="2" font-size="9">s</tspan><tspan dy="-6" font-size="9">+</tspan><tspan dy="4">(13) ≅ X</tspan><tspan dy="2" font-size="9">ns</tspan><tspan dy="-6" font-size="9">+</tspan><tspan dy="4">(13) ('Cursed Curve')</tspan></text>
+  <text x="598" y="352" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">Exactly 7 ℚ-points (1 cusp + 6 CM) — powers (3, 4, 13) frontier</text>
   <text x="598" y="371" fill="#DC2626" font-family="#{FONT_MONO}" font-size="11.2" font-weight="800">#{prt_str('P2B-EXT')}  (Annals Landmark)</text>
 
   <rect x="578" y="390" width="480" height="92" rx="8" fill="#FFFFFF" stroke="#D97706" stroke-width="2.0"/>
   <rect x="578" y="390" width="8" height="92" rx="3" fill="#D97706"/>
   <text x="598" y="414" fill="#78350F" font-family="#{FONT_SANS}" font-size="13.5" font-weight="800">Jaswal (Late-2026 Preprints, Pending Peer Review)</text>
-  <text x="598" y="436" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">Targets unconditional n = 11, 17, 19 and genus-511 X_ns+(121)</text>
+  <text x="598" y="436" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">Targets unconditional n = 11, 17, 19 and genus-511 X<tspan dy="2" font-size="9">ns</tspan><tspan dy="-6" font-size="9">+</tspan><tspan dy="4">(121)</tspan></text>
   <text x="598" y="454" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="500">Crucial Gap: n = 13 [(3,4,13)] remains GRH-conditional</text>
   <text x="598" y="473" fill="#B45309" font-family="#{FONT_MONO}" font-size="10.8" font-weight="800">Status: Preprint under review; leaves (3,4,13) #1 open</text>
 
   <rect x="578" y="492" width="480" height="98" rx="8" fill="#047857"/>
   <text x="596" y="518" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="13.5" font-weight="800">Joint Complementarity on New #1 Frontier (3, 4, 13)</text>
-  <text x="596" y="540" fill="#ECFDF5" font-family="#{FONT_SANS}" font-size="12" font-weight="600">BDMTV seals Cartan curve X_ns+(13) unconditionally + SVH A03</text>
-  <text x="596" y="559" fill="#ECFDF5" font-family="#{FONT_SANS}" font-size="12" font-weight="600">transfers 864a1^(-3) kill &amp; C ≡ 9 (mod 16) in Lean 4 directly</text>
+  <text x="596" y="540" fill="#ECFDF5" font-family="#{FONT_SANS}" font-size="12" font-weight="600">BDMTV seals Cartan curve X<tspan dy="2" font-size="9">ns</tspan><tspan dy="-6" font-size="9">+</tspan><tspan dy="4">(13) unconditionally + SVH A03</tspan></text>
+  <text x="596" y="559" fill="#ECFDF5" font-family="#{FONT_SANS}" font-size="12" font-weight="600">transfers 864a1<tspan dy="-4" font-size="9">(−3)</tspan><tspan dy="4"> kill &amp; C ≡ 9 (mod 16) in Lean 4 directly</tspan></text>
   <text x="596" y="579" fill="#A7F3D0" font-family="#{FONT_MONO}" font-size="11.2" font-weight="800">Joint Pipeline beats both isolated approaches on Nash Utility</text>
 BODY
 write_svg("fig_03_modular_symplectic_and_twist_elimination_map.svg", 1100, 626, "Domain 2 Gate 2 Modular Symplectic and Twist Elimination Comparison", fig03_body)
 
 # === FIG 04: Domain 3 — Proof-Collision Ceilings & Computational Sieve Frontier ===
 sieve_bars = [
-  ["Norvig (2000) Python Beal",   18.0, "Bases <= 1,000 (legacy)",         "url(#extBarH)", "#7C2D12"],
-  ["ABC@Home (Leiden BOINC)",     19.0, "All abc triples c < 2^63",        "url(#extBarH)", "#7C2D12"],
-  ["SVH Gen-8 (3,5,7) Tier 3",    38.5, "C0 <= 10^21.15 (Lean cert.)",     "url(#svhBarH)", "#0C4A6E"],
-  ["SVH Gen-8 (3,4,13) Frontier", 40.0, "C0 <= 10^27.14 (23.9T checks)",   "url(#svhBarH)", "#0C4A6E"],
-  ["SVH Gen-8 (4,5,23) Peak",     54.0, "3.90 T/s ARM64 NEON (0 hits)",    "url(#cmpBarH)", "#064E3B"]
+  ["Norvig (2000) Python Beal",   18.0, "Bases ≤ 1,000 (legacy)",         "url(#extBarH)", "#7C2D12"],
+  ["ABC@Home (Leiden BOINC)",     19.0, "All abc triples c < 2⁶³",        "url(#extBarH)", "#7C2D12"],
+  ["SVH Gen-8 (3,5,7) Tier 3",    38.5, "C₀ ≤ 10²¹·¹⁵ (Lean cert.)",      "url(#svhBarH)", "#0C4A6E"],
+  ["SVH Gen-8 (3,4,13) Frontier", 40.0, "C₀ ≤ 10²⁷·¹⁴ (23.9T checks)",    "url(#svhBarH)", "#0C4A6E"],
+  ["SVH Gen-8 (4,5,23) Peak",     54.0, "3.90 T/s ARM64 NEON (0 hits)",   "url(#cmpBarH)", "#064E3B"]
 ]
 s_svg = +""
 sieve_bars.each_with_index do |(lbl, logm, note, grad, dk), i|
@@ -932,7 +932,7 @@ sieve_bars.each_with_index do |(lbl, logm, note, grad, dk), i|
   s_svg << %(<text x="38" y="#{y + 23}" fill="#0F172A" font-family="#{FONT_SANS}" font-size="13.5" font-weight="700">#{esc(lbl)}</text>\n)
   s_svg << %(<rect x="266" y="#{y + 4}" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>\n)
   s_svg << %(<rect x="266" y="#{y + 4}" width="#{format('%.1f', bw)}" height="28" rx="6" fill="#{grad}" stroke="#{dk}" stroke-width="1.8"/>\n)
-  s_svg << %(<text x="#{format('%.1f', 266 + bw + 10)}" y="#{y + 23}" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">10^#{format('%.1f', logm)}</text>\n)
+  s_svg << %(<text x="#{format('%.1f', 266 + bw + 10)}" y="#{y + 23}" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">#{format('%.1f', logm)}</tspan></text>\n)
   s_svg << %(<text x="790" y="#{y + 23}" fill="#334155" font-family="#{FONT_SANS}" font-size="12.5" font-weight="600">#{esc(note)}</text>\n)
 end
 
@@ -940,7 +940,7 @@ fig04_body = <<~BODY
   #{header_band(1100, "Domain 3: Proof-Collision Inversion & Computational Verification Frontier", "Fiery Vermilion = Legacy External Searches  |  Electric Blue & Emerald = SVH Gen-8 ARM64 NEON Certified Floors")}
 
   <text x="38" y="132" fill="#0F172A" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">COMPUTATIONAL ENGINE</text>
-  <text x="266" y="132" fill="#0F172A" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">CERTIFIED HEIGHT CEILING log10(M)  [SCALE 0 to 60]</text>
+  <text x="266" y="132" fill="#0F172A" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">CERTIFIED HEIGHT CEILING log₁₀(M)  [SCALE 0 to 60]</text>
   <text x="790" y="132" fill="#0F172A" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">VERIFIED OUTPUT / METRIC</text>
   <line x1="24" y1="142" x2="1076" y2="142" stroke="#0F172A" stroke-width="2.0"/>
   #{s_svg}
@@ -948,20 +948,20 @@ fig04_body = <<~BODY
   <!-- Bottom Two-Panel High-Contrast Analytic Bridge Contrast -->
   <rect x="24" y="444" width="516" height="166" rx="12" fill="#F0F9FF" stroke="#0369A1" stroke-width="2.5" filter="url(#cardShadow)"/>
   <rect x="24" y="444" width="516" height="34" rx="10" fill="#0369A1"/>
-  <text x="42" y="467" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="14.5" font-weight="800">SVH Exact Zero-O(.) Proof-Collision Inversion (ProofD)</text>
-  <text x="42" y="500" fill="#0F172A" font-family="#{FONT_MONO}" font-size="10.6" font-weight="700">log10(C0) &lt;= (6 - S_max(6+eta)) log10(M_floor) - log10(64/27 * 4^eta)</text>
-  <text x="42" y="525" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12.5" font-weight="500">Strength: Exact 2^12 cancellation; Lean integer-power certified;</text>
-  <text x="42" y="544" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12.5" font-weight="500">converts hardware floors directly into explicit Szpiro targets C0.</text>
-  <text x="42" y="568" fill="#B45309" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">Honest Limit: Conditional bridge — needs external c_4^3 &lt;= C0 N^8.</text>
+  <text x="42" y="467" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="14.5" font-weight="800">SVH Exact Zero-O(·) Proof-Collision Inversion (ProofD)</text>
+  <text x="42" y="500" fill="#0F172A" font-family="#{FONT_MONO}" font-size="10.6" font-weight="700">log₁₀(C₀) ≤ (6 − S<tspan dy="2" font-size="8">max</tspan><tspan dy="-2">(6+η)) log₁₀(M</tspan><tspan dy="2" font-size="8">floor</tspan><tspan dy="-2">) − log₁₀((64/27)·4</tspan><tspan dy="-4" font-size="8.5">η</tspan><tspan dy="4">)</tspan></text>
+  <text x="42" y="525" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12.5" font-weight="500">Strength: Exact 2¹² cancellation; Lean integer-power certified;</text>
+  <text x="42" y="544" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12.5" font-weight="500">converts hardware floors directly into explicit Szpiro targets C₀.</text>
+  <text x="42" y="568" fill="#B45309" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">Honest Limit: Conditional bridge — needs external c₄³ ≤ C₀ N⁸.</text>
   <text x="42" y="594" fill="#0369A1" font-family="#{FONT_MONO}" font-size="11.5" font-weight="800">#{prt_str('P3A-SVH')}  (Peak Practicality + Clarity)</text>
 
   <rect x="560" y="444" width="516" height="166" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2.5" filter="url(#cardShadow)"/>
   <rect x="560" y="444" width="516" height="34" rx="10" fill="#C2410C"/>
-  <text x="578" y="467" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="14.5" font-weight="800">Pasten (2024 Invent. Math. &amp; JNT) &amp; Stewart-Yu (2001)</text>
-  <text x="578" y="500" fill="#0F172A" font-family="#{FONT_MONO}" font-size="11.5" font-weight="700">Unconditional subexponential abc via Shimura curves over Z</text>
-  <text x="578" y="525" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12.5" font-weight="500">Strength: Proves unconditional inequalities over Z with zero hypotheses;</text>
+  <text x="578" y="467" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="14.5" font-weight="800">Pasten (2024 Invent. Math. &amp; JNT) &amp; Stewart–Yu (2001)</text>
+  <text x="578" y="500" fill="#0F172A" font-family="#{FONT_MONO}" font-size="11.5" font-weight="700">Unconditional subexponential abc via Shimura curves over ℤ</text>
+  <text x="578" y="525" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12.5" font-weight="500">Strength: Proves unconditional inequalities over ℤ with zero hypotheses;</text>
   <text x="578" y="544" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12.5" font-weight="500">first major subexponential abc advance in 23 years + Chowla bound.</text>
-  <text x="578" y="568" fill="#B45309" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">Honest Limit: Exponential exp(rad^eps) cannot yet touch polynomial N^8.</text>
+  <text x="578" y="568" fill="#B45309" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">Honest Limit: Exponential exp(rad<tspan dy="-4" font-size="9">ε</tspan><tspan dy="4">) cannot yet touch polynomial N⁸.</tspan></text>
   <text x="578" y="594" fill="#C2410C" font-family="#{FONT_MONO}" font-size="11.5" font-weight="800">#{prt_str('P3A-EXT')}  (Peak Unconditional Depth)</text>
 BODY
 write_svg("fig_04_proof_collision_and_sieve_throughput_frontier.svg", 1100, 630, "Domain 3 Proof-Collision Inversion and Computational Sieve Frontier", fig04_body)
@@ -973,14 +973,14 @@ fig05_body = <<~BODY
   <!-- Left Panel: Pair 4A -->
   <rect x="24" y="112" width="516" height="494" rx="12" fill="#FFFFFF" stroke="#0F172A" stroke-width="2.5" filter="url(#cardShadow)"/>
   <rect x="24" y="112" width="516" height="38" rx="10" fill="#0369A1"/>
-  <text x="42" y="137" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="15" font-weight="800">Pair 4A: Zero-Wall Hypergeometric Motives (gamma in Z)</text>
+  <text x="42" y="137" fill="#FFFFFF" font-family="#{FONT_SANS}" font-size="15" font-weight="800">Pair 4A: Zero-Wall Hypergeometric Motives (γ ∈ ℤ)</text>
   <text x="42" y="169" fill="#334155" font-family="#{FONT_SANS}" font-size="12" font-weight="700">Trace coverage modulo p (lower % = stronger Kraus elimination power)</text>
 
   <!-- Bold Traffic-Light Trace Sparsity Bars -->
   <text x="42" y="200" fill="#0F172A" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">SVH Rank-3 (3,4,13) q=37 (Pigeonhole)</text>
   <rect x="42" y="209" width="464" height="26" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
   <rect x="42" y="209" width="96" height="26" rx="6" fill="#059669" stroke="#064E3B" stroke-width="1.6"/>
-  <text x="148" y="227" fill="#047857" font-family="#{FONT_MONO}" font-size="12" font-weight="800">&lt;= 35/169 (20.7%)</text>
+  <text x="148" y="227" fill="#047857" font-family="#{FONT_MONO}" font-size="12" font-weight="800">≤ 35/169 (20.7%)</text>
 
   <text x="42" y="260" fill="#0F172A" font-family="#{FONT_SANS}" font-size="12.5" font-weight="800">SVH Rank-3 (3,4,13) q=157 (Measured)</text>
   <rect x="42" y="269" width="464" height="26" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
@@ -1000,7 +1000,7 @@ fig05_body = <<~BODY
   <rect x="42" y="432" width="480" height="156" rx="9" fill="#F8FAFC" stroke="#0F172A" stroke-width="1.8"/>
   <text x="58" y="456" fill="#0369A1" font-family="#{FONT_SANS}" font-size="13" font-weight="800">SVH vs. BCM (2015) / RRV-LMFDB / PVT (2025)</text>
   <text x="58" y="478" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="600">SVH: 77 zero-wall candidates, Rank-3 (3,4,p) and Rank-4</text>
-  <text x="58" y="496" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="600">(3,5,p) Eisenstein motives (gamma = 0), Lean-checked.</text>
+  <text x="58" y="496" fill="#1E293B" font-family="#{FONT_SANS}" font-size="12" font-weight="600">(3,5,p) Eisenstein motives (γ = 0), Lean-checked.</text>
   <text x="58" y="520" fill="#C2410C" font-family="#{FONT_SANS}" font-size="12" font-weight="600">External: BCM Gauss sums + LMFDB HGM atlas +</text>
   <text x="58" y="538" fill="#C2410C" font-family="#{FONT_SANS}" font-size="12" font-weight="600">PVT (arXiv:2512.17845) conditional (5,p,3) machinery.</text>
   <text x="58" y="562" fill="#0369A1" font-family="#{FONT_MONO}" font-size="11.2" font-weight="800">4A SVH: #{prt_str('P4A-SVH')}</text>
@@ -1101,7 +1101,7 @@ p_keys.each_with_index do |k, i|
 end
 
 fig07_body = <<~BODY
-  #{header_band(1100, "Grand Synthesis: Persona Sensitivity & The Complementarity Multiplier", "10-Pair Mean Nash/Cobb-Douglas Usefulness U_geo(w) = P^wP * R^wR * T^wT — Electric Blue (SVH) vs. Fiery Vermilion (Ext) vs. Emerald (Joint)")}
+  #{header_band(1100, "Grand Synthesis: Persona Sensitivity & The Complementarity Multiplier", "10-Pair Mean Nash/Cobb-Douglas Geometric Usefulness (Weighted AM–GM) — Electric Blue (SVH) vs. Fiery Vermilion (Ext) vs. Emerald (Joint)")}
 
   <!-- Bold High-Contrast Legend -->
   <rect x="242" y="108" width="20" height="16" rx="4" fill="url(#svhBar)" stroke="#0C4A6E" stroke-width="1.6"/>

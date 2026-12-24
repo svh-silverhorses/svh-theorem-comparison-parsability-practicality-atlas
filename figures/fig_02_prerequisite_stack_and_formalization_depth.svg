@@ -102,7 +102,7 @@
 <rect x="530" y="268" width="234" height="26" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
 <rect x="530" y="268" width="198.9" height="26" rx="6" fill="#0EA5E9" stroke="#0369A1" stroke-width="1.5"/>
 <text x="776" y="286" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13" font-weight="800">85%</text>
-<text x="832" y="286" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Reyssat 10^155.5</text>
+<text x="832" y="286" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Reyssat 10¹⁵⁵·⁵</text>
 <rect x="24" y="315" width="1052" height="44" rx="7" fill="#FFFFFF"/>
 <text x="38" y="342" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Mason-Stothers + Mathlib4</text>
 <rect x="278" y="323" width="38" height="26" rx="6" fill="#EA580C" stroke="#7C2D12" stroke-width="1.6"/>
@@ -170,10 +170,10 @@
 
 <rect x="656" y="536" width="192" height="56" rx="8" fill="#DC2626"/>
 <text x="752" y="559" text-anchor="middle" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">4. Quad. Chabauty</text>
-<text x="752" y="579" text-anchor="middle" fill="#FEE2E2" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" font-weight="700">0 files (X_ns+(13))</text>
+<text x="752" y="579" text-anchor="middle" fill="#FEE2E2" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" font-weight="700">0 files (X<tspan dy="2" font-size="8">ns</tspan><tspan dy="-5" font-size="8">+</tspan><tspan dy="3">(13))</tspan></text>
 
 <rect x="860" y="536" width="196" height="56" rx="8" fill="#DC2626"/>
 <text x="958" y="559" text-anchor="middle" fill="#FFFFFF" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="800">5. HGM &amp; Eff. Szpiro</text>
-<text x="958" y="579" text-anchor="middle" fill="#FEE2E2" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" font-weight="700">0 files (Open Z)</text>
+<text x="958" y="579" text-anchor="middle" fill="#FEE2E2" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.8" font-weight="700">0 files (Open ℤ)</text>
 
 </svg>

@@ -41,9 +41,13 @@ svg_files.each do |f|
   begin
     doc = REXML::Document.new(xml)
     doc.elements.each("//text") do |el|
-      txt = el.text.to_s
+      txt = el.texts.map(&:value).join("")
+      el.elements.each("tspan") { |ts| txt += ts.texts.map(&:value).join("") }
       issues << "[SVG !] #{rel}: exclamation point in text node '#{txt}'" if txt.include?("!")
       issues << "[SVG rim tan] #{rel}: forbidden phrase 'rim tan'" if txt.downcase.include?("rim tan")
+      if txt.match?(/<=|>=|!=|->|10\^\d|c_4\^3|\bgamma\b|\bsigma_/)
+        issues << "[SVG ASCII MATH] #{rel}: raw ASCII math in '#{txt.strip}'"
+      end
     end
   rescue => e
     issues << "[SVG XML] #{rel}: #{e.message}"
@@ -127,6 +131,9 @@ md_files.each do |f|
     issues << "[OPNAME] #{rel}: \\operatorname found in '#{m[0, 60]}'" if m.include?("\\operatorname")
     issues << "[RAW ^*] #{rel}: raw ^* found in '#{m[0, 60]}' (use ^{\\ast})" if m.include?("^*")
     issues << "[RAW < or >] #{rel}: raw < or > inside math '#{m[0, 60]}' (use \\lt/\\gt)" if m =~ /[<>]/
+    if m.match?(/\\[!,;:%\{\}]/) || m.include?("\\\\[")
+      issues << "[COMMONMARK ESCAPE] #{rel}: CommonMark-stripped escape in '#{m[0, 60]}'"
+    end
   end
 
   # Check GFM math traps outside code spans
