@@ -1,8 +1,12 @@
 # SVH Comparative Theorem Atlas — Parsability, Practicality & Overall Usefulness vs. Closest Research Groups
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25586298.svg)](https://doi.org/10.5281/zenodo.25586298)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
+
 **SVH ✧ Silver Horses — ⚜ The Philosophers**  
 **Author:** Jonathan Pyles (Independent Researcher, SVH — Silver Horses)  
-**Repositories Audited:** [`svh-beal-conjecture`](https://github.com/svh-silverhorses/svh-beal-conjecture) (Zenodo DOI `10.5281/zenodo.25140123`, `65/65` Lean 4 proofs) &nbsp;+&nbsp; [`svh-fractions-to-complexplane-step-by-step-unified-textbook`](https://github.com/svh-silverhorses/svh-fractions-to-complexplane-step-by-step-unified-textbook) (`Ch01`–`Ch03`, `4,444` Argand Clocks, 3D Harmonics Studio)
+**Repositories Audited:** [`svh-beal-conjecture`](https://github.com/svh-silverhorses/svh-beal-conjecture) (Zenodo DOI `10.5281/zenodo.25140123`, `65/65` Lean 4 proofs) &nbsp;+&nbsp; [`svh-fractions-to-complexplane-step-by-step-unified-textbook`](https://github.com/svh-silverhorses/svh-fractions-to-complexplane-step-by-step-unified-textbook) (Zenodo DOI `10.5281/zenodo.25586302`, `Ch01`–`Ch03`, `4,444` Argand Clocks, 3D Harmonics Studio)
+**Implemented Synthesis Edition:** [`svh-beal-hypergeometric-synthesis`](https://github.com/svh-silverhorses/svh-beal-hypergeometric-synthesis) (Zenodo DOI [`10.5281/zenodo.25586220`](https://doi.org/10.5281/zenodo.25586220))  
 
 This repository delivers a rigorous, transparent, and reproducible mathematical comparison between **all major theorem clusters across both SVH repositories** and **the 10 closest-oriented landmark theorems, formalization projects, and computational groups in the external research literature** (`20` frameworks total, arranged as `10` exact head-to-head pairs across `5` domains plus a `6th` grand synthesis). Every score is derived from open, dimensionless equations computed deterministically by zero-dependency Ruby code, with **zero sycophancy** and explicit accounting of where SVH leads, where external groups strictly dominate, and where composing both stacks maximizes joint utility.
 
