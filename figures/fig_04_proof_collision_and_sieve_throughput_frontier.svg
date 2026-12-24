@@ -58,31 +58,31 @@
 <text x="38" y="175" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Norvig (2000) Python Beal</text>
 <rect x="266" y="156" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
 <rect x="266" y="156" width="129.0" height="28" rx="6" fill="url(#extBarH)" stroke="#7C2D12" stroke-width="1.8"/>
-<text x="405.0" y="175" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">18.0</tspan></text>
+<text x="708" y="175" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">18.0</tspan></text>
 <text x="790" y="175" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Bases ≤ 1,000 (legacy)</text>
 <rect x="24" y="203" width="1052" height="44" rx="7" fill="#FFFFFF"/>
 <text x="38" y="230" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">ABC@Home (Leiden BOINC)</text>
 <rect x="266" y="211" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
 <rect x="266" y="211" width="136.2" height="28" rx="6" fill="url(#extBarH)" stroke="#7C2D12" stroke-width="1.8"/>
-<text x="412.2" y="230" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">19.0</tspan></text>
+<text x="708" y="230" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">19.0</tspan></text>
 <text x="790" y="230" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">All abc triples c &lt; 2⁶³</text>
 <rect x="24" y="258" width="1052" height="44" rx="7" fill="#F8FAFC"/>
 <text x="38" y="285" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">SVH Gen-8 (3,5,7) Tier 3</text>
 <rect x="266" y="266" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
 <rect x="266" y="266" width="275.9" height="28" rx="6" fill="url(#svhBarH)" stroke="#0C4A6E" stroke-width="1.8"/>
-<text x="551.9" y="285" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">38.5</tspan></text>
+<text x="708" y="285" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">38.5</tspan></text>
 <text x="790" y="285" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">C₀ ≤ 10²¹·¹⁵ (Lean cert.)</text>
 <rect x="24" y="313" width="1052" height="44" rx="7" fill="#FFFFFF"/>
 <text x="38" y="340" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">SVH Gen-8 (3,4,13) Frontier</text>
 <rect x="266" y="321" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
 <rect x="266" y="321" width="286.7" height="28" rx="6" fill="url(#svhBarH)" stroke="#0C4A6E" stroke-width="1.8"/>
-<text x="562.7" y="340" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">40.0</tspan></text>
+<text x="708" y="340" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">40.0</tspan></text>
 <text x="790" y="340" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">C₀ ≤ 10²⁷·¹⁴ (23.9T checks)</text>
 <rect x="24" y="368" width="1052" height="44" rx="7" fill="#F8FAFC"/>
 <text x="38" y="395" fill="#0F172A" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">SVH Gen-8 (4,5,23) Peak</text>
 <rect x="266" y="376" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>
 <rect x="266" y="376" width="387.0" height="28" rx="6" fill="url(#cmpBarH)" stroke="#064E3B" stroke-width="1.8"/>
-<text x="663.0" y="395" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">54.0</tspan></text>
+<text x="708" y="395" fill="#0F172A" font-family="'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">54.0</tspan></text>
 <text x="790" y="395" fill="#334155" font-family="'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">3.90 T/s ARM64 NEON (0 hits)</text>
 
 

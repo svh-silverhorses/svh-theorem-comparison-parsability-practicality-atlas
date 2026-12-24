@@ -932,7 +932,7 @@ sieve_bars.each_with_index do |(lbl, logm, note, grad, dk), i|
   s_svg << %(<text x="38" y="#{y + 23}" fill="#0F172A" font-family="#{FONT_SANS}" font-size="13.5" font-weight="700">#{esc(lbl)}</text>\n)
   s_svg << %(<rect x="266" y="#{y + 4}" width="430" height="28" rx="6" fill="#E2E8F0" stroke="#0F172A" stroke-width="1.5"/>\n)
   s_svg << %(<rect x="266" y="#{y + 4}" width="#{format('%.1f', bw)}" height="28" rx="6" fill="#{grad}" stroke="#{dk}" stroke-width="1.8"/>\n)
-  s_svg << %(<text x="#{format('%.1f', 266 + bw + 10)}" y="#{y + 23}" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">#{format('%.1f', logm)}</tspan></text>\n)
+  s_svg << %(<text x="708" y="#{y + 23}" fill="#0F172A" font-family="#{FONT_MONO}" font-size="12.5" font-weight="800">10<tspan dy="-4" font-size="9.5">#{format('%.1f', logm)}</tspan></text>\n)
   s_svg << %(<text x="790" y="#{y + 23}" fill="#334155" font-family="#{FONT_SANS}" font-size="12.5" font-weight="600">#{esc(note)}</text>\n)
 end
 
