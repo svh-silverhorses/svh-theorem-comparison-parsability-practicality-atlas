@@ -20,7 +20,7 @@ Separating $\mathcal{T}$ from $\mathcal{P}$ and $\mathcal{R}$ is essential for m
 
 ## 2. Exact Derivation of the Parsability Index ($\mathcal{P}$)
 
-Let a theorem or framework $X$ have prerequisite stack tier $D_{\text{prereq}} \in \{1, 2, 3, 4, 5\}$ and effective self-contained proof length $L_{\text{eff}} \gt 0$ (measured in normalized core proof pages or self-contained formal steps):
+Let a theorem or framework $X$ have prerequisite stack tier $D_{\text{prereq}} \in \lbrace1, 2, 3, 4, 5\rbrace$ and effective self-contained proof length $L_{\text{eff}} \gt 0$ (measured in normalized core proof pages or self-contained formal steps):
 
 | Tier $D_{\text{prereq}}$ | Minimum Mathematical Stack Required to Parse Full Proof | Normalized Score $p_1$ |
 | :---: | :--- | :---: |
@@ -33,7 +33,7 @@ Let a theorem or framework $X$ have prerequisite stack tier $D_{\text{prereq}} \
 Define the four sub-indices $p_1, p_2, p_3, p_4 \in [0, 1]$:
 
 $$
-p_1 = \frac{6 - D_{\text{prereq}}}{5}, \qquad p_2 = \frac{1}{1 + \alpha \ln\left(1 + \frac{L_{\text{eff}}}{L_0}\right)} \quad (\alpha = 0.65,\; L_0 = 25),
+p_1 = \frac{6 - D_{\text{prereq}}}{5}, \qquad p_2 = \frac{1}{1 + \alpha \ln\left(1 + \frac{L_{\text{eff}}}{L_0}\right)} \quad (\alpha = 0.65,\enspace L_0 = 25),
 $$
 
 where $p_3 \in [0, 1]$ measures **Verification & Axiom Transparency** (`1.00` = Lean 4 kernel-verified with zero `sorry` and standard axioms only; `0.85–0.94` = peer-reviewed proof or elementary identity with open reproducible code; `0.65–0.82` = peer-reviewed theorem relying on heavy CAS packages or deep unformalized machinery; `0.45–0.65` = GRH-conditional or unrefereed preprint), and $p_4 \in [0, 1]$ measures **Constructive Algorithmic Traceability** (`0.90–0.99` = explicit worked step-by-step recipe; `0.55–0.75` = semi-explicit CAS workflow; `0.25–0.45` = qualitative or ineffective existence proof).
@@ -41,7 +41,7 @@ where $p_3 \in [0, 1]$ measures **Verification & Axiom Transparency** (`1.00` = 
 The **Parsability Index** is then the convex combination:
 
 $$
-\mathcal{P}(X) = 100 \cdot \bigl(0.30\,p_1 + 0.20\,p_2 + 0.25\,p_3 + 0.25\,p_4\bigr).
+\mathcal{P}(X) = 100 \cdot \bigl(0.30\thinspace p_1 + 0.20\thinspace p_2 + 0.25\thinspace p_3 + 0.25\thinspace p_4\bigr).
 $$
 
 ### Theorem M.1 (Parsability Gradient Law)
@@ -62,7 +62,7 @@ $$
 The **Practicality Index** averages four equal-weight operational sub-indices $r_1, r_2, r_3, r_4 \in [0, 1]$:
 
 $$
-\mathcal{R}(X) = 100 \cdot \bigl(0.25\,r_1 + 0.25\,r_2 + 0.25\,r_3 + 0.25\,r_4\bigr),
+\mathcal{R}(X) = 100 \cdot \bigl(0.25\thinspace r_1 + 0.25\thinspace r_2 + 0.25\thinspace r_3 + 0.25\thinspace r_4\bigr),
 $$
 
 where:
@@ -78,7 +78,7 @@ where:
 To give full mathematical credit to unconditional frontier breakthroughs and universal canonical theories, we define:
 
 $$
-\mathcal{T}(X) = 100 \cdot \bigl(0.30\,t_1 + 0.25\,t_2 + 0.20\,t_3 + 0.25\,t_4\bigr),
+\mathcal{T}(X) = 100 \cdot \bigl(0.30\thinspace t_1 + 0.25\thinspace t_2 + 0.20\thinspace t_3 + 0.25\thinspace t_4\bigr),
 $$
 
 where $t_1$ measures **Unconditional Closure Power** over the target domain (e.g., closing an equation over $\mathbb{Z}$ unconditionally scores `0.95–0.98`, whereas a conditional bridge or computational floor scores `0.52–0.76`), $t_2$ measures **Mathematical Generality & Universality**, $t_3$ measures **Peer-Reviewed & Community Citation Validation** (`0.95–1.00` for *Annals* / *Inventiones* / Nobel-tier classics vs. `0.50–0.55` for newly published independent 2026 archives awaiting journal refereeing), and $t_4$ measures **Resolution of Deep Open Research Bottlenecks**.
@@ -93,7 +93,7 @@ For any reader priority vector $\mathbf{w} = (w_{\mathcal{P}}, w_{\mathcal{R}}, 
 
 $$
 \mathcal{U}_{\text{lin}}(\mathbf{w}) = w_{\mathcal{P}}\mathcal{P} + w_{\mathcal{R}}\mathcal{R} + w_{\mathcal{T}}\mathcal{T}, \qquad
-\mathcal{U}_{\text{geo}}(\mathbf{w}) = \mathcal{P}^{w_{\mathcal{P}}}\,\mathcal{R}^{w_{\mathcal{R}}}\,\mathcal{T}^{w_{\mathcal{T}}}.
+\mathcal{U}_{\text{geo}}(\mathbf{w}) = \mathcal{P}^{w_{\mathcal{P}}}\thinspace\mathcal{R}^{w_{\mathcal{R}}}\thinspace\mathcal{T}^{w_{\mathcal{T}}}.
 $$
 
 ### Theorem M.2 (Weighted AM–GM Balance Penalty)

@@ -18,8 +18,8 @@ Applying Definition M.3 from the [Methodology Guide](../GUIDE_Methodology_and_Sc
 ### Theorem S.1 (Exact 2D $(\mathcal{P}, \mathcal{R})$ Pareto Frontier)
 
 Out of all 20 evaluated frameworks, **exactly two** are undominated in the Parsability–Practicality plane $(\mathcal{P}, \mathcal{R})$:
-1. **`P5A-SVH` — SVH Argand Clocks, `4,444` Atlas & 3D Studio** ($\mathcal{P} = 94.19,\; \mathcal{R} = 94.25$): Global #1 in Parsability, #2 in Practicality.
-2. **`P4B-EXT` — Petkovšek–Wilf–Zeilberger (*A=B*) & NIST DLMF Ch. 16** ($\mathcal{P} = 72.54,\; \mathcal{R} = 95.50$): Global #1 in Practicality.
+1. **`P5A-SVH` — SVH Argand Clocks, `4,444` Atlas & 3D Studio** ($\mathcal{P} = 94.19,\enspace \mathcal{R} = 94.25$): Global #1 in Parsability, #2 in Practicality.
+2. **`P4B-EXT` — Petkovšek–Wilf–Zeilberger (*A=B*) & NIST DLMF Ch. 16** ($\mathcal{P} = 72.54,\enspace \mathcal{R} = 95.50$): Global #1 in Practicality.
 
 Every other framework in the 20-entry catalog is strictly dominated in $(\mathcal{P}, \mathcal{R})$ by at least one of these two champions.
 

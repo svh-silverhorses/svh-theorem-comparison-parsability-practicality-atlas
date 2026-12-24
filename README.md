@@ -73,7 +73,7 @@ Zero external Ruby gems or packages are required on macOS or Linux:
 
 ## Notation, Integrity & Legal Notice
 
-- The extended complex plane is denoted exclusively by capital Phi ($\Phi = \mathbb{C} \cup \{\infty\}$); the standard Normal CDF is denoted $\Phi_{\text{norm}}$.
+- The extended complex plane is denoted exclusively by capital Phi ($\Phi = \mathbb{C} \cup \lbrace\infty\rbrace$); the standard Normal CDF is denoted $\Phi_{\text{norm}}$.
 - Complex numbers are framed geometrically as fractal vectors or endpoints of rotation vectors anchored at the origin; orthogonal bezel tangents on calibrated Argand clocks are denoted **`Bezel-Barrier Tangents`**.
 - Unrefereed 2025–2026 preprints (such as `arXiv:2512.17845`, `arXiv:2506.10667`, `arXiv:2609.26996`, `arXiv:2611.25183`, and late-2026 Hexagon preprints) are explicitly labeled as preprints pending peer review rather than established unconditional closures.
 - Non-factorial exclamation marks are omitted throughout prose, tables, and figure labels.
