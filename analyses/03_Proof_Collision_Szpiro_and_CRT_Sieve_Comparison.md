@@ -20,7 +20,7 @@ This analysis evaluates **Domain 3** — the sharpest contrast in the entire atl
   3. **Logarithmic Proof-Collision Inversion (`proof_collision_log10_closure`):** Combining $R \lt M^{S_{\max}}$ with a computational lower floor $M \ge M_{\text{floor}}$ proves that whenever $6 - S_{\max}(6 + \eta) \gt 0$, **any** restricted Modified Szpiro constant satisfying
 
 $$
-\log_{10} C_0 \le \bigl(6 - S_{\max}(6 + \eta)\bigr)\log_{10} M_{\text{floor}} - \log_{10}\!\left(\frac{64}{27}\cdot 4^{\eta}\right)
+\log_{10} C_0 \le \bigl(6 - S_{\max}(6 + \eta)\bigr)\log_{10} M_{\text{floor}} - \log_{10}\left(\frac{64}{27}\cdot 4^{\eta}\right)
 $$
 
 forces every counterexample strictly below $M_{\text{floor}}$, closing the signature. In `ProofE.gen8_tier3_and_post33p_collision_bounds`, Lean integer-power arithmetic certifies with zero floating-point error that at $6 + \eta = 8$:

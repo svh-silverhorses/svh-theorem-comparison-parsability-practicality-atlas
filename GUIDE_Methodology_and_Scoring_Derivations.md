@@ -33,7 +33,7 @@ Let a theorem or framework $X$ have prerequisite stack tier $D_{\text{prereq}} \
 Define the four sub-indices $p_1, p_2, p_3, p_4 \in [0, 1]$:
 
 $$
-p_1 = \frac{6 - D_{\text{prereq}}}{5}, \qquad p_2 = \frac{1}{1 + \alpha \ln\!\left(1 + \frac{L_{\text{eff}}}{L_0}\right)} \quad (\alpha = 0.65,\; L_0 = 25),
+p_1 = \frac{6 - D_{\text{prereq}}}{5}, \qquad p_2 = \frac{1}{1 + \alpha \ln\left(1 + \frac{L_{\text{eff}}}{L_0}\right)} \quad (\alpha = 0.65,\; L_0 = 25),
 $$
 
 where $p_3 \in [0, 1]$ measures **Verification & Axiom Transparency** (`1.00` = Lean 4 kernel-verified with zero `sorry` and standard axioms only; `0.85–0.94` = peer-reviewed proof or elementary identity with open reproducible code; `0.65–0.82` = peer-reviewed theorem relying on heavy CAS packages or deep unformalized machinery; `0.45–0.65` = GRH-conditional or unrefereed preprint), and $p_4 \in [0, 1]$ measures **Constructive Algorithmic Traceability** (`0.90–0.99` = explicit worked step-by-step recipe; `0.55–0.75` = semi-explicit CAS workflow; `0.25–0.45` = qualitative or ineffective existence proof).
@@ -50,7 +50,7 @@ Holding $p_3$ and $p_4$ fixed, the exact partial derivatives of $\mathcal{P}$ wi
 
 $$
 \frac{\partial \mathcal{P}}{\partial D_{\text{prereq}}} = -6.0 \text{ points per tier}, \qquad
-\frac{\partial \mathcal{P}}{\partial L_{\text{eff}}} = -\frac{20\alpha}{\left(1 + \alpha \ln\!\left(1 + \frac{L_{\text{eff}}}{L_0}\right)\right)^2 (L_0 + L_{\text{eff}})} \lt 0.
+\frac{\partial \mathcal{P}}{\partial L_{\text{eff}}} = -\frac{20\alpha}{\left(1 + \alpha \ln\left(1 + \frac{L_{\text{eff}}}{L_0}\right)\right)^2 (L_0 + L_{\text{eff}})} \lt 0.
 $$
 
 **Proof:** Differentiating $30 \cdot \frac{6 - D_{\text{prereq}}}{5} = 36 - 6 D_{\text{prereq}}$ yields $-6.0$ identically. Applying the chain rule to $20 \cdot \bigl(1 + \alpha \ln(1 + L_{\text{eff}}/L_0)\bigr)^{-1}$ gives $-\frac{20\alpha}{(1 + \alpha \ln(1 + L_{\text{eff}}/L_0))^2} \cdot \frac{1/L_0}{1 + L_{\text{eff}}/L_0} = -\frac{20\alpha}{(1 + \alpha \ln(1 + L_{\text{eff}}/L_0))^2 (L_0 + L_{\text{eff}})} \lt 0$ for all $L_{\text{eff}} \gt 0$. Moreover, the magnitude decays as $O\bigl(L_{\text{eff}}^{-1} (\ln L_{\text{eff}})^{-2}\bigr)$, so lengthening a short 10-page proof costs far more parsability per page than extending an already 120-page treatise — matching real human reading friction. $\square$
