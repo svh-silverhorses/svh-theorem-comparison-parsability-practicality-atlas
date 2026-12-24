@@ -1,0 +1,41 @@
+{
+  "title": "SVH Comparative Theorem Atlas: Parsability, Practicality & Overall Usefulness Across 20 Frameworks",
+  "description": "Reproducible open-formula comparative benchmark atlas contrasting all major SVH theorem clusters against 10 closest-oriented external research groups and landmark frameworks (20 frameworks total across 5 domains plus grand synthesis), measuring Parsability (P), Practicality (R), Theoretical Scope & Depth (T), Pareto frontiers, and joint complementarity uplift via zero-dependency Ruby scoring scripts, verified CSV datasets, and high-contrast SVG figures.",
+  "upload_type": "software",
+  "license": "MIT",
+  "version": "2026.12.23",
+  "publication_date": "2026-12-23",
+  "creators": [
+    {
+      "name": "Pyles, Jonathan",
+      "affiliation": "Independent Researcher, SVH — Silver Horses"
+    }
+  ],
+  "keywords": [
+    "Comparative Theorem Benchmark",
+    "Parsability",
+    "Practicality",
+    "Pareto Frontier",
+    "Beal Conjecture",
+    "Lean 4",
+    "Mathlib4",
+    "Petkovsek-Wilf-Zeilberger",
+    "NIST DLMF Chapter 16",
+    "Hypergeometric Motives"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25140123",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "software"
+    },
+    {
+      "identifier": "https://github.com/svh-silverhorses/svh-beal-hypergeometric-synthesis",
+      "relation": "isCompiledBy",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ],
+  "access_right": "open"
+}
