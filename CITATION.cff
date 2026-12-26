@@ -6,19 +6,20 @@ authors:
   - family-names: Pyles
     given-names: Jonathan
     affiliation: "Independent Researcher, SVH — Silver Horses"
-version: "2026.12.23.1"
-doi: "10.5281/zenodo.25589549"
-date-released: "2026-12-23"
+version: "2026.12.26"
+doi: "10.5281/zenodo.25586297"
+date-released: "2026-12-26"
 license: MIT
 repository-code: "https://github.com/svh-silverhorses/svh-theorem-comparison-parsability-practicality-atlas"
 url: "https://github.com/svh-silverhorses/svh-theorem-comparison-parsability-practicality-atlas"
 abstract: >-
-  Open-formula comparative benchmark atlas evaluating 20 mathematical and computational
-  frameworks (10 exact head-to-head pairs across 5 domains plus a grand synthesis,
-  organized under theorem-benchmark-comparisons/) across Parsability (P), Practicality
-  (R), Theoretical Scope & Depth (T), and geometric Nash utility across four reader
-  personas, with reproducible Ruby scoring code, CSV ledgers, and 8 publication-typography
-  editorial SVG visualizations.
+  Open-formula comparative benchmark atlas (v2026.12.26 precision edition) evaluating
+  20 mathematical and computational frameworks (10 exact head-to-head pairs across 5 domains
+  plus a grand synthesis, organized under theorem-benchmark-comparisons/) across Parsability (P),
+  Practicality (R), Theoretical Scope & Depth (T), and geometric Nash utility across four reader
+  personas, enforcing exact Ch. 3 Theorem 3.1 single-term 1F0 dichotomy, partial-fraction
+  multi-pole decompositions, and Stage-4 repeated single-pole (d+1)Fd conditions, with
+  reproducible Ruby scoring code, CSV ledgers, and 8 publication-typography editorial SVG visualizations.
 keywords:
   - Comparative Mathematics Benchmark
   - Parsability Index

@@ -1,10 +1,10 @@
 {
   "title": "SVH Comparative Theorem Benchmark Atlas: Parsability, Practicality & Overall Usefulness Across 20 Frameworks",
-  "description": "Reproducible open-formula comparative benchmark atlas contrasting all major SVH theorem clusters against 10 closest-oriented external research groups and landmark frameworks (20 frameworks total across 5 domains plus grand synthesis, organized under theorem-benchmark-comparisons/), measuring Parsability (P), Practicality (R), Theoretical Scope & Depth (T), Pareto frontiers, and joint complementarity uplift via zero-dependency Ruby scoring scripts, verified CSV datasets, and 8 high-contrast publication-typography SVG figures.",
+  "description": "Reproducible open-formula comparative benchmark atlas (v2026.12.26 precision edition) contrasting all major SVH theorem clusters against 10 closest-oriented external research groups and landmark frameworks (20 frameworks total across 5 domains plus grand synthesis, organized under theorem-benchmark-comparisons/), enforcing exact Ch. 3 Theorem 3.1 single-term 1F0 dichotomy (including Newsvendor and Bose-Einstein/Planck), partial-fraction finite combinations for multi-pole rational maps, and Stage-4 repeated single-pole (d+1)Fd collapse conditions, while measuring Parsability (P), Practicality (R), Theoretical Scope & Depth (T), Pareto frontiers, and joint complementarity uplift via zero-dependency Ruby scoring scripts, verified CSV datasets, and 8 high-contrast publication-typography SVG figures.",
   "upload_type": "software",
   "license": "MIT",
-  "version": "2026.12.23.1",
-  "publication_date": "2026-12-23",
+  "version": "2026.12.26",
+  "publication_date": "2026-12-26",
   "creators": [
     {
       "name": "Pyles, Jonathan",
@@ -41,6 +41,12 @@
       "relation": "isSupplementTo",
       "scheme": "doi",
       "resource_type": "software"
+    },
+    {
+      "identifier": "10.5281/zenodo.25640972",
+      "relation": "isSupplementedBy",
+      "scheme": "doi",
+      "resource_type": "publication-article"
     }
   ],
   "access_right": "open"
