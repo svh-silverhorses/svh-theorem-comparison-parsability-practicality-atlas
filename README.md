@@ -1,11 +1,11 @@
 # SVH Comparative Theorem Atlas — Parsability, Practicality & Overall Usefulness vs. Closest Research Groups
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25589549.svg)](https://doi.org/10.5281/zenodo.25589549)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25647966.svg)](https://doi.org/10.5281/zenodo.25647966)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.md)
 
 **SVH ✧ Silver Horses — ⚜ The Philosophers**  
 **Author:** Jonathan Pyles (Independent Researcher, SVH — Silver Horses)  
-**Repositories Audited:** [`svh-beal-conjecture`](https://github.com/svh-silverhorses/svh-beal-conjecture) (Zenodo DOI `10.5281/zenodo.25140123`, `65/65` Lean 4 proofs) &nbsp;+&nbsp; [`svh-fractions-to-complexplane-step-by-step-unified-textbook`](https://github.com/svh-silverhorses/svh-fractions-to-complexplane-step-by-step-unified-textbook) (Zenodo DOI `10.5281/zenodo.25589062`, `Ch01`–`Ch03`, `4,444` Argand Clocks, 3D Harmonics Studio, Euler $\zeta(4)$ Paper)
+**Repositories Audited:** [`svh-beal-conjecture`](https://github.com/svh-silverhorses/svh-beal-conjecture) (Zenodo DOI `10.5281/zenodo.25140123`, `65/65` Lean 4 proofs) &nbsp;+&nbsp; [`svh-fractions-to-complexplane-step-by-step-unified-textbook`](https://github.com/svh-silverhorses/svh-fractions-to-complexplane-step-by-step-unified-textbook) (Zenodo DOI `10.5281/zenodo.25647965`, `Ch01`–`Ch03`, `4,444` Argand Clocks, 3D Harmonics Studio, Euler $\zeta(4)$ Paper)
 **Implemented Synthesis Edition:** [`svh-beal-hypergeometric-synthesis`](https://github.com/svh-silverhorses/svh-beal-hypergeometric-synthesis) (Zenodo DOI [`10.5281/zenodo.25588205`](https://doi.org/10.5281/zenodo.25588205))  
 **Multi-Century Lineages Paper & 60fps Animations:** [`svh-nine-theories-multi-century-lineages`](https://github.com/svh-silverhorses/svh-nine-theories-multi-century-lineages) (Zenodo DOI [`10.5281/zenodo.25640972`](https://doi.org/10.5281/zenodo.25640972) — *One Red Dot Seen by Nine Theories*, `1545–2026`, `80–481 yr` verbatim symbol survivals, `27/27` panel checks, typeset PDF, `amsart` TeX, interactive studio & three `1080×1350` 60fps MP4s)  
 
